@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:45:58+00:00",
+ "updated": "2026-11-29T14:13:04+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -2058,7 +2058,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/ML-Engineer_R0023071",
      "remote": false,
-     "posted": "2026-11-13",
+     "posted": "2026-11-12",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-03T18:47:27+00:00"
@@ -2069,7 +2069,7 @@
      "location": "Spain (Barcelona)",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/UI-Animator_R0019205-1",
      "remote": false,
-     "posted": "2026-11-11",
+     "posted": "2026-11-10",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-29T00:15:52+00:00"
@@ -2080,7 +2080,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Art-Lead_R0023080-1",
      "remote": false,
-     "posted": "2026-11-06",
+     "posted": "2026-11-05",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-05T09:04:25+00:00"
@@ -2091,7 +2091,7 @@
      "location": "Spain (Barcelona)",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/Associate-Product-Analyst_R0023038",
      "remote": false,
-     "posted": "2026-11-06",
+     "posted": "2026-11-05",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-05T15:55:11+00:00"
@@ -2102,7 +2102,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Growth-Data-Scientist_R0022972",
      "remote": false,
-     "posted": "2026-11-07",
+     "posted": "2026-11-06",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-06T12:55:34+00:00"
@@ -2113,7 +2113,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Junior-Game-Economy-Manager_R0023150-1",
      "remote": false,
-     "posted": "2026-11-25",
+     "posted": "2026-11-24",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-24T15:51:12+00:00"
@@ -2146,7 +2146,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Principal-Tech-Artist_R0023079",
      "remote": false,
-     "posted": "2026-11-11",
+     "posted": "2026-11-10",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-10T22:22:18+00:00"
@@ -2157,7 +2157,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-ML-Engineer_R0023070",
      "remote": false,
-     "posted": "2026-11-20",
+     "posted": "2026-11-19",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-03T18:47:27+00:00"
@@ -2168,7 +2168,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Associate-Game-Ops-Manager_R0022377",
      "remote": false,
-     "posted": "2026-10-30",
+     "posted": null,
      "design": false,
      "local": true,
      "firstSeen": "2026-10-29T00:15:52+00:00"
@@ -2190,7 +2190,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Data-Scientist_R0023068",
      "remote": false,
-     "posted": "2026-11-07",
+     "posted": "2026-11-06",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-06T12:55:34+00:00"
@@ -2201,7 +2201,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Games-Producer_R0023047",
      "remote": false,
-     "posted": "2026-11-06",
+     "posted": "2026-11-05",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-05T15:55:11+00:00"
@@ -2223,7 +2223,7 @@
      "location": "Barcelona, Spain",
      "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Stochastic-Modelling-Specialist_R0022927",
      "remote": false,
-     "posted": "2026-11-18",
+     "posted": "2026-11-17",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-17T18:46:29+00:00"
@@ -3978,7 +3978,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 378,
+   "total": 380,
    "jobs": [
     {
      "id": "36186",
@@ -4069,6 +4069,17 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
+     "id": "31365",
+     "title": "Level Designer",
+     "location": "Singapore, Singapore, Singapore",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
+     "remote": false,
+     "posted": "2026-11-10T10:30:11+00:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
      "id": "37696",
      "title": "Level Designer",
      "location": "Belgrade, City of Belgrade, Serbia",
@@ -4086,17 +4097,6 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoe-level-designer/",
      "remote": false,
      "posted": "2026-09-17T10:32:08+01:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "31365",
-     "title": "Level Designer",
-     "location": "Singapore, Singapore, Singapore",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
-     "remote": false,
-     "posted": "2026-11-10T10:30:11+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -4275,18 +4275,6 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
-     "id": "38348",
-     "title": "Systems Designer (Live Ops & Economy) - 6 Month FTC/Freelance, Electric Square",
-     "location": "United Kingdom",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRO-systems-designer-live-ops-economy-6-month-ftcfreelance-electric-square/",
-     "remote": false,
-     "posted": "2026-11-19T10:32:07+00:00",
-     "freelance": true,
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-19T14:24:17+00:00"
-    },
-    {
      "id": "36187",
      "title": "Technical Designer (Remote) - Talent Pipeline",
      "location": "Netherlands",
@@ -4343,9 +4331,9 @@
     },
     {
      "id": "38343",
-     "title": "Dutch Game Linguist",
+     "title": "In-house Dutch Video Games Linguist",
      "location": "Barcelona, Catalonia, Spain",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRd-dutch-game-linguist/",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRd-in-house-dutch-video-games-linguist/",
      "remote": false,
      "posted": "2026-11-18T10:32:09+00:00",
      "design": false,
@@ -4353,26 +4341,59 @@
      "firstSeen": "2026-11-18T13:55:13+00:00"
     },
     {
-     "id": "38342",
-     "title": "Polish Game Linguist",
+     "id": "24163",
+     "title": "In-house French Video Games Linguist",
      "location": "Barcelona, Catalonia, Spain",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRM-polish-game-linguist/",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/W91-in-house-french-video-games-linguist/",
      "remote": false,
-     "posted": "2026-11-18T10:32:07+00:00",
+     "posted": "2026-11-29T10:30:09+00:00",
      "design": false,
      "local": true,
-     "firstSeen": "2026-11-18T13:55:13+00:00"
+     "firstSeen": "2026-11-29T14:13:04+00:00"
+    },
+    {
+     "id": "24743",
+     "title": "In-house German Video Games Linguist",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/Wd2-in-house-german-video-games-linguist/",
+     "remote": false,
+     "posted": "2026-11-29T10:30:11+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "37718",
+     "title": "In-house Italian Video Games Linguist",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoT-in-house-italian-video-games-linguist/",
+     "remote": false,
+     "posted": "2026-11-29T10:31:33+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-29T14:13:04+00:00"
     },
     {
      "id": "38341",
-     "title": "Russian Game Linguist",
+     "title": "In-house Russian Video Games Linguist",
      "location": "Barcelona, Catalonia, Spain",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRg-russian-game-linguist/",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRg-in-house-russian-video-games-linguist/",
      "remote": false,
      "posted": "2026-11-18T10:32:05+00:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-18T13:55:13+00:00"
+    },
+    {
+     "id": "35087",
+     "title": "In-house Spanish Video Games Linguist",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xuE-in-house-spanish-video-games-linguist/",
+     "remote": false,
+     "posted": "2026-11-29T10:30:34+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-29T14:13:04+00:00"
     },
     {
      "id": "36183",
