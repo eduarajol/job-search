@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:18:55+00:00",
+ "updated": "2026-11-30T06:46:54+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1191,7 +1191,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-28T17:49:21+00:00",
-   "total": 112,
+   "total": 113,
    "jobs": [
     {
      "id": "4965778101",
@@ -1216,17 +1216,6 @@
      "firstSeen": "2026-11-02T06:46:57+00:00"
     },
     {
-     "id": "5042795101",
-     "title": "Casual Mobile Level Designer - Peoplefun",
-     "location": "USA",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5042795101",
-     "remote": false,
-     "posted": "2026-11-19T12:45:06-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-19T18:46:38+00:00"
-    },
-    {
      "id": "5015075101",
      "title": "Casual Mobile Level Designer - Peoplefun",
      "location": "Dallas",
@@ -1236,6 +1225,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "5042795101",
+     "title": "Casual Mobile Level Designer - Peoplefun",
+     "location": "USA",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5042795101",
+     "remote": false,
+     "posted": "2026-11-19T12:45:06-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-19T18:46:38+00:00"
     },
     {
      "id": "4955732101",
@@ -1260,6 +1260,17 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
+     "id": "5041468101",
+     "title": "Lead Game Designer",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
+     "remote": false,
+     "posted": "2026-11-23T11:01:12-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
      "id": "5041466101",
      "title": "Lead Game Designer",
      "location": "Toronto",
@@ -1277,17 +1288,6 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041467101",
      "remote": false,
      "posted": "2026-11-23T11:01:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
-     "id": "5041468101",
-     "title": "Lead Game Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
-     "remote": false,
-     "posted": "2026-11-23T11:01:12-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1337,23 +1337,23 @@
      "firstSeen": "2026-11-11T23:27:57+00:00"
     },
     {
-     "id": "5027862101",
-     "title": "Senior Game Designer - Wordscapes - Peoplefun",
-     "location": "Remote Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027862101",
-     "remote": true,
-     "posted": "2026-11-17T15:12:07-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-18T00:57:58+00:00"
-    },
-    {
      "id": "5027846101",
      "title": "Senior Game Designer - Wordscapes - Peoplefun",
      "location": "Dallas",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
      "remote": false,
      "posted": "2026-11-17T15:05:34-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-18T00:57:58+00:00"
+    },
+    {
+     "id": "5027862101",
+     "title": "Senior Game Designer - Wordscapes - Peoplefun",
+     "location": "Remote Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027862101",
+     "remote": true,
+     "posted": "2026-11-17T15:12:07-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-18T00:57:58+00:00"
@@ -1381,6 +1381,17 @@
      "firstSeen": "2026-11-09T19:51:24+00:00"
     },
     {
+     "id": "5031308101",
+     "title": "Senior Game Economy Designer",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
+     "remote": false,
+     "posted": "2026-11-09T12:49:14-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-09T19:51:24+00:00"
+    },
+    {
      "id": "5031309101",
      "title": "Senior Game Economy Designer",
      "location": "Warsaw",
@@ -1392,15 +1403,15 @@
      "firstSeen": "2026-11-09T19:51:24+00:00"
     },
     {
-     "id": "5031308101",
-     "title": "Senior Game Economy Designer",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
+     "id": "5041464101",
+     "title": "Sr. Game Economy Designer",
+     "location": "Montreal",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041464101",
      "remote": false,
-     "posted": "2026-11-09T12:49:14-05:00",
+     "posted": "2026-11-23T10:56:59-05:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-09T19:51:24+00:00"
+     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041463101",
@@ -1420,17 +1431,6 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
      "remote": false,
      "posted": "2026-11-23T10:57:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
-     "id": "5041464101",
-     "title": "Sr. Game Economy Designer",
-     "location": "Montreal",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041464101",
-     "remote": false,
-     "posted": "2026-11-23T10:56:59-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1458,17 +1458,6 @@
      "firstSeen": "2026-11-23T15:56:05+00:00"
     },
     {
-     "id": "4988598101",
-     "title": "Data Analyst",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988598101",
-     "remote": false,
-     "posted": "2026-09-28T09:42:08-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4988635101",
      "title": "Data Analyst",
      "location": "Remote Europe",
@@ -1480,12 +1469,12 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "4988610101",
-     "title": "Fraud Analyst",
+     "id": "4988598101",
+     "title": "Data Analyst",
      "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988598101",
      "remote": false,
-     "posted": "2026-09-28T09:45:46-04:00",
+     "posted": "2026-09-28T09:42:08-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1497,6 +1486,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988636101",
      "remote": true,
      "posted": "2026-09-28T09:54:28-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4988610101",
+     "title": "Fraud Analyst",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
+     "remote": false,
+     "posted": "2026-09-28T09:45:46-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1568,23 +1568,23 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "4960068101",
-     "title": "Senior Ad Monetisation Analyst",
-     "location": "Remote Europe",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4960068101",
-     "remote": true,
-     "posted": "2026-08-25T06:37:03-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4962295101",
      "title": "Senior Ad Monetisation Analyst",
      "location": "Barcelona",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4962295101",
      "remote": false,
      "posted": "2026-08-27T10:44:54-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4960068101",
+     "title": "Senior Ad Monetisation Analyst",
+     "location": "Remote Europe",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4960068101",
+     "remote": true,
+     "posted": "2026-08-25T06:37:03-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1741,7 +1741,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 39,
+   "total": 38,
    "jobs": [
     {
      "id": "6270839004",
@@ -2785,7 +2785,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 307,
+   "total": 305,
    "jobs": [
     {
      "id": "216318",
@@ -3417,7 +3417,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 198,
+   "total": 197,
    "jobs": [
     {
      "id": "7102266",
@@ -3448,17 +3448,6 @@
      "url": "https://www.riotgames.com/en/work-with-us/job/8231348?gh_jid=8231348",
      "remote": false,
      "posted": "2026-09-29T12:52:29-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "8302241",
-     "title": "Senior Game Designer - Unpublished R&D Product",
-     "location": "Shanghai, China",
-     "url": "https://www.riotgames.com/en/work-with-us/job/8302241?gh_jid=8302241",
-     "remote": false,
-     "posted": "2026-10-21T23:47:48-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -4855,7 +4844,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 209,
+   "total": 208,
    "jobs": [
     {
      "id": "6098184004",
@@ -5089,7 +5078,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 67,
+   "total": 66,
    "jobs": [
     {
      "id": "account-manager-chinese-speaking-remote-in-europe-europe-remote-49958-29475",
