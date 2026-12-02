@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:49:21+00:00",
+ "updated": "2026-12-02T06:46:38+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -4144,7 +4144,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 15,
+   "total": 14,
    "jobs": [
     {
      "id": "7361228f-02ca-43ed-b2b6-5c3ab1c6bd7b",
@@ -4479,15 +4479,15 @@
      "firstSeen": "2026-11-03T12:15:33+00:00"
     },
     {
-     "id": "744000158830500",
+     "id": "744000164712373",
      "title": "Senior Level Designer",
      "location": "Boston, MA, United States",
-     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000158830500",
+     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000164712373",
      "remote": false,
-     "posted": "2026-10-30T19:20:34.693Z",
+     "posted": "2026-12-02T01:55:50.819Z",
      "design": true,
      "local": false,
-     "firstSeen": "2026-10-31T00:50:55+00:00"
+     "firstSeen": "2026-12-02T06:46:38+00:00"
     },
     {
      "id": "744000146661129",
@@ -4512,7 +4512,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 189,
+   "total": 190,
    "jobs": [
     {
      "id": "6098184004",
@@ -4987,7 +4987,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-11-25",
+     "posted": "2026-11-26",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -5001,7 +5001,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-564",
      "remote": true,
-     "posted": "2026-11-17",
+     "posted": "2026-11-18",
      "employer": "Next Genium",
      "level": "Junior",
      "employment": "Full time",
@@ -5015,7 +5015,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-11-10",
+     "posted": "2026-11-11",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -5029,7 +5029,7 @@
      "location": "Remote, Ukraine",
      "url": "https://ingamejob.com/en/job/ai-prototype-game-designer",
      "remote": true,
-     "posted": "2026-11-17",
+     "posted": "2026-11-18",
      "employer": "Mind Studios Games",
      "level": "Middle",
      "employment": "Freelance",
@@ -5044,7 +5044,7 @@
      "location": "Relocate, Remote, Malta",
      "url": "https://ingamejob.com/en/job/senior-technical-designer-new-ip-1",
      "remote": true,
-     "posted": "2026-11-10",
+     "posted": "2026-11-11",
      "employer": "4A Games",
      "level": "Senior",
      "employment": "Full time",
