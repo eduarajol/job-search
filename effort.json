@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:52:07Z",
+  "updated": "2026-12-02T18:50:24Z",
   "levels": {
     "bajo": "Reutilizas casi todo lo que tienes. Una hora o menos.",
     "medio": "Hay que adaptar CV y mensaje y preparar algo concreto. Media jornada.",
@@ -249,6 +249,14 @@
     "tripledot:5043843101": {
       "level": "alto",
       "note": "Pide prototipar juegos en Unity y C# con herramientas de IA, un portfolio de prototipos propios y ruso B2."
+    },
+    "king:R028429": {
+      "level": "alto",
+      "note": "Level design sénior de puzzle casual con gestión de estudios externos. Pide portfolio de niveles y editores de puzzle."
+    },
+    "ingamejob:game-design-consultant-camera-controlled-fitness-games": {
+      "level": "alto",
+      "note": "Pide ucraniano, 5+ años en móvil con juegos casual lanzados y balance de dificultad con datos."
     }
   }
 }
