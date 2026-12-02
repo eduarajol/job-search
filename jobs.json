@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:46:38+00:00",
+ "updated": "2026-12-02T14:26:57+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -83,23 +83,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5388807008",
-     "title": "Lead Systems Designer - Star Trek Fleet Command",
-     "location": "IE - Dublin, Ireland",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
-     "remote": false,
-     "posted": "2026-08-13T06:54:47-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5379017008",
      "title": "Lead Systems Designer - Star Trek Fleet Command",
      "location": "GB - London, United Kingdom",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5379017008?gh_jid=5379017008",
      "remote": false,
      "posted": "2026-08-13T06:52:46-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5388807008",
+     "title": "Lead Systems Designer - Star Trek Fleet Command",
+     "location": "IE - Dublin, Ireland",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
+     "remote": false,
+     "posted": "2026-08-13T06:54:47-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -414,7 +414,7 @@
     },
     {
      "id": "5454516008",
-     "title": "MBA Product Leadership Rotational Program (2026-2027 Grads) - Live Games",
+     "title": "MBA Product Leadership Rotational Program (2026-2027 Grads)",
      "location": "ES - Barcelona, Spain",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5454516008?gh_jid=5454516008",
      "remote": false,
@@ -911,7 +911,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 43,
+   "total": 44,
    "jobs": [
     {
      "id": "744000163468009",
@@ -981,15 +981,15 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "744000163831209",
+     "id": "744000164785109",
      "title": "Lead VFX Artist",
      "location": "Barcelona, CT, Spain",
-     "url": "https://jobs.smartrecruiters.com/Gameloft/744000163831209",
+     "url": "https://jobs.smartrecruiters.com/Gameloft/744000164785109",
      "remote": false,
-     "posted": "2026-11-26T09:09:46.802Z",
+     "posted": "2026-12-02T12:29:16.225Z",
      "design": false,
      "local": true,
-     "firstSeen": "2026-11-26T15:09:40+00:00"
+     "firstSeen": "2026-12-02T14:26:57+00:00"
     }
    ]
   },
@@ -1238,12 +1238,12 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "5043846101",
+     "id": "5043844101",
      "title": "Game Designer / AI Game Prototyper",
-     "location": "Tbilisi",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
+     "location": "Warsaw",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
      "remote": false,
-     "posted": "2026-11-23T04:38:26-05:00",
+     "posted": "2026-11-23T04:37:52-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
@@ -1260,26 +1260,15 @@
      "firstSeen": "2026-12-01T18:47:21+00:00"
     },
     {
-     "id": "5043844101",
+     "id": "5043846101",
      "title": "Game Designer / AI Game Prototyper",
-     "location": "Warsaw",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
+     "location": "Tbilisi",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
      "remote": false,
-     "posted": "2026-11-23T04:37:52-05:00",
+     "posted": "2026-11-23T04:38:26-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
-    },
-    {
-     "id": "5041468101",
-     "title": "Lead Game Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
-     "remote": false,
-     "posted": "2026-11-23T11:01:12-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041466101",
@@ -1288,6 +1277,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
      "remote": false,
      "posted": "2026-11-23T11:00:47-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "5041468101",
+     "title": "Lead Game Designer",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
+     "remote": false,
+     "posted": "2026-11-23T11:01:12-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1381,12 +1381,12 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
-     "id": "5031308101",
+     "id": "5031309101",
      "title": "Senior Game Economy Designer",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
+     "location": "Warsaw",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031309101",
      "remote": false,
-     "posted": "2026-11-09T12:49:14-05:00",
+     "posted": "2026-11-09T12:50:56-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
@@ -1403,15 +1403,26 @@
      "firstSeen": "2026-11-09T19:51:24+00:00"
     },
     {
-     "id": "5031309101",
+     "id": "5031308101",
      "title": "Senior Game Economy Designer",
-     "location": "Warsaw",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031309101",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
      "remote": false,
-     "posted": "2026-11-09T12:50:56-05:00",
+     "posted": "2026-11-09T12:49:14-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
+    },
+    {
+     "id": "5041463101",
+     "title": "Sr. Game Economy Designer",
+     "location": "Toronto",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041463101",
+     "remote": false,
+     "posted": "2026-11-23T10:56:57-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041465101",
@@ -1431,17 +1442,6 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041464101",
      "remote": false,
      "posted": "2026-11-23T10:56:59-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
-     "id": "5041463101",
-     "title": "Sr. Game Economy Designer",
-     "location": "Toronto",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041463101",
-     "remote": false,
-     "posted": "2026-11-23T10:56:57-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1480,23 +1480,23 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "4988636101",
-     "title": "Fraud Analyst",
-     "location": "Remote Europe",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988636101",
-     "remote": true,
-     "posted": "2026-09-28T09:54:28-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4988610101",
      "title": "Fraud Analyst",
      "location": "Barcelona",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
      "remote": false,
      "posted": "2026-09-28T09:45:46-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4988636101",
+     "title": "Fraud Analyst",
+     "location": "Remote Europe",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988636101",
+     "remote": true,
+     "posted": "2026-09-28T09:54:28-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1513,23 +1513,23 @@
      "firstSeen": "2026-11-04T12:58:37+00:00"
     },
     {
-     "id": "4939366101",
-     "title": "Product Director (Hybrid Casual)",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
-     "remote": false,
-     "posted": "2026-07-28T03:29:33-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
      "id": "5045066101",
      "title": "Product Director (Hybrid Casual)",
      "location": "Remote Europe",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045066101",
      "remote": true,
      "posted": "2026-11-23T12:19:13-05:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "4939366101",
+     "title": "Product Director (Hybrid Casual)",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
+     "remote": false,
+     "posted": "2026-07-28T03:29:33-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1568,23 +1568,23 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "4960068101",
-     "title": "Senior Ad Monetisation Analyst",
-     "location": "Remote Europe",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4960068101",
-     "remote": true,
-     "posted": "2026-08-25T06:37:03-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4962295101",
      "title": "Senior Ad Monetisation Analyst",
      "location": "Barcelona",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4962295101",
      "remote": false,
      "posted": "2026-08-27T10:44:54-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4960068101",
+     "title": "Senior Ad Monetisation Analyst",
+     "location": "Remote Europe",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4960068101",
+     "remote": true,
+     "posted": "2026-08-25T06:37:03-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1752,7 +1752,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 39,
+   "total": 40,
    "jobs": [
     {
      "id": "6270839004",
@@ -1797,17 +1797,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-11-13T18:46:16+00:00"
-    },
-    {
-     "id": "6119743004",
-     "title": "Senior Meta Designer - Unannouced Project",
-     "location": "London, UK; Remote, UK",
-     "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6119743004",
-     "remote": true,
-     "posted": "2026-07-30T05:21:48-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
      "id": "6269988004",
@@ -1922,7 +1911,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 19,
+   "total": 18,
    "jobs": [
     {
      "id": "39792f97-064a-4744-a812-da844620b80e",
@@ -2181,19 +2170,8 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 67,
+   "total": 66,
    "jobs": [
-    {
-     "id": "ace7bbeb-31ff-44ea-991d-223ef9685284",
-     "title": "Combat Designer | Concepteur de combats",
-     "location": "Quebec",
-     "url": "https://jobs.lever.co/larian/ace7bbeb-31ff-44ea-991d-223ef9685284",
-     "remote": false,
-     "posted": "2026-07-28T13:36:12.406000+00:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
     {
      "id": "66793055-cc67-4691-8191-56713e457714",
      "title": "Combat Designer – Open Application | Concepteur de combats - candidature libre",
@@ -2366,7 +2344,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 50,
+   "total": 51,
    "jobs": [
     {
      "id": "R027887",
@@ -2596,7 +2574,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 289,
+   "total": 292,
    "jobs": [
     {
      "id": "216318",
@@ -3092,6 +3070,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
+    },
+    {
+     "id": "216571",
+     "title": "Software Engineer Intern - Automation",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern-Automation/216571",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-02T14:26:57+00:00"
     }
    ]
   },
@@ -3107,7 +3096,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 193,
+   "total": 194,
    "jobs": [
     {
      "id": "7102266",
@@ -3255,7 +3244,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 37,
+   "total": 38,
    "jobs": [
     {
      "id": "8288743",
@@ -3370,7 +3359,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 33,
+   "total": 30,
    "jobs": []
   },
   {
@@ -3483,7 +3472,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T00:15:52+00:00",
-   "total": 8,
+   "total": 9,
    "jobs": [
     {
      "id": "4438743009",
@@ -3550,6 +3539,17 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-10-29T00:15:52+00:00"
+    },
+    {
+     "id": "4414661009",
+     "title": "Test Manager – Quality Assurance | Europe | Fully Remote",
+     "location": "Spain, United Kingdom, Czech Republic",
+     "url": "https://job-boards.greenhouse.io/escapevelocityentertainmentinc/jobs/4414661009",
+     "remote": true,
+     "posted": "2026-10-07T05:44:55-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-02T14:26:57+00:00"
     }
    ]
   },
@@ -4195,19 +4195,8 @@
    "logos": null,
    "status": "ok",
    "since": "2026-11-05T09:54:19+00:00",
-   "total": 8,
+   "total": 7,
    "jobs": [
-    {
-     "id": "805b5037-c1a4-4cd0-b231-736ed3144fc4",
-     "title": "Game Economy Designer",
-     "location": "Europe (Remote), Kyiv, Ukraine",
-     "url": "https://viragames.teamtailor.com/jobs/8026441-game-economy-designer",
-     "remote": true,
-     "posted": "2026-07-06T18:10:10+02:00",
-     "design": true,
-     "local": true,
-     "firstSeen": "2026-11-05T09:54:19+00:00"
-    },
     {
      "id": "69b850bf-c636-415d-a1f6-354f9b7b710f",
      "title": "Senior Game Designer",
@@ -4512,7 +4501,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 190,
+   "total": 191,
    "jobs": [
     {
      "id": "6098184004",
@@ -4606,7 +4595,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 75,
+   "total": 62,
    "jobs": [
     {
      "id": "4426184009",
@@ -4615,17 +4604,6 @@
      "url": "https://careers.nintendo.com/?gh_jid=4426184009",
      "remote": false,
      "posted": "2026-09-30T14:55:43-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-29T14:16:28+00:00"
-    },
-    {
-     "id": "4418258009",
-     "title": "Intern - User Experience",
-     "location": "Redmond, WA",
-     "url": "https://careers.nintendo.com/?gh_jid=4418258009",
-     "remote": false,
-     "posted": "2026-10-19T15:13:19-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-29T14:16:28+00:00"
@@ -4698,9 +4676,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 5,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
@@ -4756,7 +4735,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 60,
+   "total": 61,
    "jobs": [
     {
      "id": "account-manager-chinese-speaking-remote-in-europe-europe-remote-49958-29475",
@@ -4933,6 +4912,17 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-10-29T14:16:28+00:00"
+    },
+    {
+     "id": "senior-legal-counsel-europe-united-kingdom-52167-29508",
+     "title": "Senior Legal Counsel",
+     "location": "Remote, Europe, United Kingdom",
+     "url": "https://www.pentasia.com/careers/senior-legal-counsel-europe-united-kingdom-52167-29508",
+     "remote": true,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-02T14:26:57+00:00"
     },
     {
      "id": "senior-python-engineer-europe-38145-29394",
