@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:50:24Z",
+  "updated": "2026-12-03T18:50:03Z",
   "levels": {
     "bajo": "Reutilizas casi todo lo que tienes. Una hora o menos.",
     "medio": "Hay que adaptar CV y mensaje y preparar algo concreto. Media jornada.",
@@ -257,6 +257,10 @@
     "ingamejob:game-design-consultant-camera-controlled-fitness-games": {
       "level": "alto",
       "note": "Pide ucraniano, 5+ años en móvil con juegos casual lanzados y balance de dificultad con datos."
+    },
+    "ubisoft-mobile:744000165080829": {
+      "level": "alto",
+      "note": "Diseño de economía y monetización puro. Pide experiencia demostrada llevando economías F2P y calendarios de live ops."
     }
   }
 }
