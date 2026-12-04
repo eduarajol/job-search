@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:46:36+00:00",
+ "updated": "2026-12-04T05:55:19+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 163,
+   "total": 158,
    "jobs": [
     {
      "id": "5442575008",
@@ -105,23 +105,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5448555008",
-     "title": "Lead UX Designer - Star Trek Fleet Command",
-     "location": "IE - Ireland",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5448555008?gh_jid=5448555008",
-     "remote": false,
-     "posted": "2026-10-12T04:46:49-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5449846008",
      "title": "Lead UX Designer - Star Trek Fleet Command",
      "location": "GB - London, United Kingdom",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5449846008?gh_jid=5449846008",
      "remote": false,
      "posted": "2026-10-12T04:46:53-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5448555008",
+     "title": "Lead UX Designer - Star Trek Fleet Command",
+     "location": "IE - Ireland",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5448555008?gh_jid=5448555008",
+     "remote": false,
+     "posted": "2026-10-12T04:46:49-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -265,17 +265,6 @@
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5390680008?gh_jid=5390680008",
      "remote": false,
      "posted": "2026-08-14T11:18:23-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "5450722008",
-     "title": "Director, Product MONOPOLY GO!",
-     "location": "ES - Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5450722008?gh_jid=5450722008",
-     "remote": false,
-     "posted": "2026-10-13T05:49:37-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -867,7 +856,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 43,
+   "total": 42,
    "jobs": [
     {
      "id": "744000163468009",
@@ -2256,7 +2245,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 55,
+   "total": 53,
    "jobs": [
     {
      "id": "R027887",
@@ -2393,7 +2382,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T20:11:37+00:00",
-   "total": 52,
+   "total": 54,
    "jobs": [
     {
      "id": "R028379",
@@ -2486,7 +2475,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 286,
+   "total": 285,
    "jobs": [
     {
      "id": "216318",
@@ -2997,7 +2986,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 196,
+   "total": 197,
    "jobs": [
     {
      "id": "7102266",
@@ -3260,7 +3249,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 33,
+   "total": 34,
    "jobs": []
   },
   {
@@ -4322,7 +4311,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 54,
+   "total": 56,
    "jobs": [
     {
      "id": "744000163655760",
@@ -4402,7 +4391,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 197,
+   "total": 196,
    "jobs": [
     {
      "id": "6098184004",
@@ -4507,7 +4496,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 62,
+   "total": 63,
    "jobs": [
     {
      "id": "4426184009",
@@ -4647,7 +4636,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 59,
+   "total": 60,
    "jobs": [
     {
      "id": "account-manager-chinese-speaking-remote-in-europe-europe-remote-49958-29475",
@@ -4889,7 +4878,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
      "remote": true,
-     "posted": "2026-12-02",
+     "posted": "2026-12-03",
      "employer": "Dewais",
      "level": "Senior",
      "employment": "Part time",
@@ -4903,7 +4892,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-11-26",
+     "posted": "2026-11-27",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4917,7 +4906,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-564",
      "remote": true,
-     "posted": "2026-11-12",
+     "posted": "2026-11-13",
      "employer": "Next Genium",
      "level": "Junior",
      "employment": "Full time",
@@ -4931,7 +4920,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-11-05",
+     "posted": "2026-11-06",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -4945,7 +4934,7 @@
      "location": "Remote, Ukraine",
      "url": "https://ingamejob.com/en/job/ai-prototype-game-designer",
      "remote": true,
-     "posted": "2026-11-19",
+     "posted": "2026-11-20",
      "employer": "Mind Studios Games",
      "level": "Middle",
      "employment": "Freelance",
@@ -4960,7 +4949,7 @@
      "location": "Relocate, Remote, Malta",
      "url": "https://ingamejob.com/en/job/senior-technical-designer-new-ip-1",
      "remote": true,
-     "posted": "2026-11-12",
+     "posted": "2026-11-13",
      "employer": "4A Games",
      "level": "Senior",
      "employment": "Full time",
