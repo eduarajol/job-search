@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:47:26+00:00",
+ "updated": "2026-12-04T23:55:34+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 157,
+   "total": 162,
    "jobs": [
     {
      "id": "5442575008",
@@ -83,6 +83,17 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
+     "id": "5388807008",
+     "title": "Lead Systems Designer - Star Trek Fleet Command",
+     "location": "IE - Dublin, Ireland",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
+     "remote": false,
+     "posted": "2026-08-13T06:54:47-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
      "id": "5379017008",
      "title": "Lead Systems Designer - Star Trek Fleet Command",
      "location": "GB - London, United Kingdom",
@@ -94,15 +105,26 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5388807008",
-     "title": "Lead Systems Designer - Star Trek Fleet Command",
-     "location": "IE - Dublin, Ireland",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
+     "id": "5500836008",
+     "title": "Lead UI Designer",
+     "location": "US - Culver City, California, United States; US - United States",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
      "remote": false,
-     "posted": "2026-08-13T06:54:47-04:00",
+     "posted": "2026-12-04T15:07:29-05:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5502926008",
+     "title": "Lead UI Designer",
+     "location": "CA - Canada",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502926008?gh_jid=5502926008",
+     "remote": false,
+     "posted": "2026-12-04T15:07:30-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
     },
     {
      "id": "5448555008",
@@ -138,6 +160,28 @@
      "firstSeen": "2026-11-14T01:28:21+00:00"
     },
     {
+     "id": "5502933008",
+     "title": "Principal UX Designer",
+     "location": "CA - Canada",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
+     "remote": false,
+     "posted": "2026-12-04T15:12:51-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5501436008",
+     "title": "Principal UX Designer",
+     "location": "US - Culver City, California, United States; US - United States",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
+     "remote": false,
+     "posted": "2026-12-04T15:12:50-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
      "id": "5238547008",
      "title": "Senior UX Designer - Monster Hunter Now",
      "location": "JP - Tokyo, Japan",
@@ -160,23 +204,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5222025008",
-     "title": "Analytics Engineer",
-     "location": "ES - Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5222025008?gh_jid=5222025008",
-     "remote": false,
-     "posted": "2026-05-19T11:02:29-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "4626426008",
      "title": "Analytics Engineer",
      "location": "ES - Barcelona, Spain",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/4626426008?gh_jid=4626426008",
      "remote": false,
      "posted": "2025-04-10T11:59:49-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5222025008",
+     "title": "Analytics Engineer",
+     "location": "ES - Barcelona, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5222025008?gh_jid=5222025008",
+     "remote": false,
+     "posted": "2026-05-19T11:02:29-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -243,17 +287,6 @@
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5212408008?gh_jid=5212408008",
      "remote": false,
      "posted": "2026-05-07T09:01:24-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "5421701008",
-     "title": "Director of Operations, Slate Development",
-     "location": "ES - Barcelona, Spain; GB - United Kingdom",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5421701008?gh_jid=5421701008",
-     "remote": false,
-     "posted": "2026-09-11T08:11:41-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -675,6 +708,17 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5494381008",
+     "title": "Staff Accountant",
+     "location": "ES - Barcelona, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5494381008?gh_jid=5494381008",
+     "remote": false,
+     "posted": "2026-12-04T16:10:25-05:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
     },
     {
      "id": "5412645008",
@@ -2486,7 +2530,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 282,
+   "total": 285,
    "jobs": [
     {
      "id": "216318",
@@ -2520,17 +2564,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-30T11:36:37+00:00"
-    },
-    {
-     "id": "216735",
-     "title": "Associate Quality Designer",
-     "location": "Orlando, United States of America",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Associate-Quality-Designer/216735",
-     "remote": false,
-     "posted": null,
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "216737",
@@ -2997,7 +3030,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 198,
+   "total": 193,
    "jobs": [
     {
      "id": "7102266",
@@ -3017,17 +3050,6 @@
      "url": "https://www.riotgames.com/en/work-with-us/job/7921706?gh_jid=7921706",
      "remote": false,
      "posted": "2026-05-18T23:06:31-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "8231348",
-     "title": "Principal Game Designer - League of Legends, ARAM Mayhem",
-     "location": "Los Angeles, USA",
-     "url": "https://www.riotgames.com/en/work-with-us/job/8231348?gh_jid=8231348",
-     "remote": false,
-     "posted": "2026-09-29T12:52:29-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -3260,7 +3282,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 35,
+   "total": 36,
    "jobs": []
   },
   {
@@ -4402,7 +4424,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 200,
+   "total": 202,
    "jobs": [
     {
      "id": "6098184004",
@@ -4436,6 +4458,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-02T18:46:40+00:00"
+    },
+    {
+     "id": "6237585004",
+     "title": "UX Designer, Payments and Commerce",
+     "location": "United States, San Diego, CA",
+     "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237585004",
+     "remote": false,
+     "posted": "2026-11-03T12:22:38-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-03T18:47:27+00:00"
     }
    ]
   },
@@ -4449,7 +4482,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 6,
+   "total": 7,
    "jobs": [
     {
      "id": "6230690004",
@@ -4647,7 +4680,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 59,
+   "total": 58,
    "jobs": [
     {
      "id": "account-manager-chinese-speaking-remote-in-europe-europe-remote-49958-29475",
