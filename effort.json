@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:50:03Z",
+  "updated": "2026-12-04T18:50:52Z",
   "levels": {
     "bajo": "Reutilizas casi todo lo que tienes. Una hora o menos.",
     "medio": "Hay que adaptar CV y mensaje y preparar algo concreto. Media jornada.",
@@ -261,6 +261,14 @@
     "ubisoft-mobile:744000165080829": {
       "level": "alto",
       "note": "Diseño de economía y monetización puro. Pide experiencia demostrada llevando economías F2P y calendarios de live ops."
+    },
+    "gameloft:744000165180820": {
+      "level": "alto",
+      "note": "Lead de gameplay con 6+ años, 2 títulos lanzados como lead o sénior, 3C de acción y prototipos en Unity o Unreal."
+    },
+    "viragames:5d126fe5-4704-4330-b399-f9335871097e": {
+      "level": "alto",
+      "note": "Pide nivel sénior en diseño móvil, Unity y crear juegos completos con IA. La oferta está en ucraniano."
     }
   }
 }
