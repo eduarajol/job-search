@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:46:28+00:00",
+ "updated": "2026-12-05T14:19:02+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -3547,7 +3547,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 381,
+   "total": 385,
    "jobs": [
     {
      "id": "36186",
@@ -3616,6 +3616,17 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
+     "id": "31365",
+     "title": "Level Designer",
+     "location": "Singapore, Singapore, Singapore",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
+     "remote": false,
+     "posted": "2026-11-10T10:30:11+00:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
      "id": "37694",
      "title": "Level Designer",
      "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -3655,17 +3666,6 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoe-level-designer/",
      "remote": false,
      "posted": "2026-09-17T10:32:08+01:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "31365",
-     "title": "Level Designer",
-     "location": "Singapore, Singapore, Singapore",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
-     "remote": false,
-     "posted": "2026-11-10T10:30:11+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -3897,6 +3897,18 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "38563",
+     "title": "Freelance Translators Onsite Temp project 2027- EN into ES/FR/DE/IT/NL/PL/RU",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/je4-freelance-translators-onsite-temp-project-2027-en-into-esfrdeitnlplru/",
+     "remote": false,
+     "posted": "2026-12-05T10:32:06+00:00",
+     "freelance": true,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-05T14:19:02+00:00"
     },
     {
      "id": "38343",
@@ -4621,9 +4633,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 6,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
@@ -4913,7 +4926,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-11-17T19:32:37+00:00",
-   "total": 6,
+   "total": 5,
    "jobs": [
     {
      "id": "game-design-consultant-camera-controlled-fitness-games",
@@ -4952,20 +4965,6 @@
      "posted": "2026-11-14",
      "employer": "Next Genium",
      "level": "Junior",
-     "employment": "Full time",
-     "design": true,
-     "local": true,
-     "firstSeen": "2026-11-17T19:32:37+00:00"
-    },
-    {
-     "id": "game-designer-ai-native",
-     "title": "Game Designer (AI-native)",
-     "location": "Remote",
-     "url": "https://ingamejob.com/en/job/game-designer-ai-native",
-     "remote": true,
-     "posted": "2026-11-05",
-     "employer": "AB Games",
-     "level": "Middle",
      "employment": "Full time",
      "design": true,
      "local": true,
