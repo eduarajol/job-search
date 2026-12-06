@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:22:52+00:00",
+ "updated": "2026-12-06T18:45:58+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1845,7 +1845,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 16,
+   "total": 15,
    "jobs": [
     {
      "id": "39792f97-064a-4744-a812-da844620b80e",
@@ -4923,7 +4923,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
      "remote": true,
-     "posted": "2026-12-03",
+     "posted": "2026-12-02",
      "employer": "Dewais",
      "level": "Senior",
      "employment": "Part time",
