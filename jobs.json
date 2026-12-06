@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:46:15+00:00",
+ "updated": "2026-12-06T00:07:03+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -4633,10 +4633,9 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "ok",
-   "since": "2026-10-29T14:16:28+00:00",
-   "total": 6,
-   "jobs": []
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "jobs": null
   },
   {
    "id": "marvelstudios",
@@ -4934,7 +4933,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
      "remote": true,
-     "posted": "2026-12-02",
+     "posted": "2026-12-03",
      "employer": "Dewais",
      "level": "Senior",
      "employment": "Part time",
@@ -4948,7 +4947,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-11-28",
+     "posted": "2026-11-29",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4962,7 +4961,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-564",
      "remote": true,
-     "posted": "2026-11-14",
+     "posted": "2026-11-15",
      "employer": "Next Genium",
      "level": "Junior",
      "employment": "Full time",
@@ -4976,7 +4975,7 @@
      "location": "Remote, Ukraine",
      "url": "https://ingamejob.com/en/job/ai-prototype-game-designer",
      "remote": true,
-     "posted": "2026-11-14",
+     "posted": "2026-11-15",
      "employer": "Mind Studios Games",
      "level": "Middle",
      "employment": "Freelance",
@@ -4991,7 +4990,7 @@
      "location": "Relocate, Remote, Malta",
      "url": "https://ingamejob.com/en/job/senior-technical-designer-new-ip-1",
      "remote": true,
-     "posted": "2026-11-14",
+     "posted": "2026-11-15",
      "employer": "4A Games",
      "level": "Senior",
      "employment": "Full time",
