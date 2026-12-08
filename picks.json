@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T06:46:14Z",
-  "basedOn": "2026-12-08T05:40:50+00:00",
+  "updated": "2026-12-08T18:46:49Z",
+  "basedOn": "2026-12-08T16:40:05+00:00",
   "picks": [
     {
       "key": "scopely:5449845008",
@@ -28,6 +28,11 @@
       "reason": "Senior Game Designer y product builder en remoto para juegos móviles con IA: conceptos, KPIs y prototipos. Pide perfil senior de producto."
     },
     {
+      "key": "ingamejob:game-design-consultant-camera-controlled-fitness-games",
+      "fit": "Baja",
+      "reason": "Consultoría remota a tiempo parcial: FTUE, progresión y specs para minijuegos fitness móviles. Pide 5+ años en móvil casual y ucraniano."
+    },
+    {
       "key": "outfit7:7823877003",
       "fit": "Baja",
       "reason": "Senior Game Designer de juegos casual de Talking Tom, Barcelona o Ljubljana. Pide 5+ años, títulos móviles lanzados y Unity."
@@ -38,19 +43,14 @@
       "reason": "Principal UX en Monopoly GO! (Barcelona): visión UX y mentoría en un F2P móvil masivo. Pide 8+ años de UX en juegos."
     },
     {
+      "key": "ingamejob:game-designer-537",
+      "fit": "Baja",
+      "reason": "Game Designer remoto en puzzles móviles: mecánicas, UX y balance de niveles. Pide 5+ años en la industria y LiveOps."
+    },
+    {
       "key": "scopely:5388806008",
       "fit": "Baja",
       "reason": "Lead Systems Designer en Star Trek Fleet Command, MMO de estrategia live. Progresión y economía. Pide liderazgo en diseño de sistemas."
-    },
-    {
-      "key": "ubisoft-mobile:744000165080829",
-      "fit": "Baja",
-      "reason": "Game Economy Designer de Growtopia, MMO sandbox live en Barcelona: economía, monetización y live ops. Pide experiencia previa en economías F2P."
-    },
-    {
-      "key": "gameloft:744000165180820",
-      "fit": "Baja",
-      "reason": "Lead Gameplay Designer de un juego de acción AA en Barcelona: 3C, meta y progresión. Pide 6+ años, 2 títulos lanzados y Unity o Unreal."
     }
   ]
 }
