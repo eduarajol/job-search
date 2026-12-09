@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T06:49:20Z",
-  "basedOn": "2026-12-09T06:45:56+00:00",
+  "updated": "2026-12-09T18:50:14Z",
+  "basedOn": "2026-12-09T18:45:51+00:00",
   "picks": [
     {
       "key": "scopely:5449845008",
@@ -48,9 +48,9 @@
       "reason": "Game Designer remoto en puzzles móviles: mecánicas, UX y balance de niveles. Pide 5+ años en la industria y LiveOps."
     },
     {
-      "key": "scopely:5388806008",
+      "key": "ingamejob:uxui-designer-40",
       "fit": "Baja",
-      "reason": "Lead Systems Designer en Star Trek Fleet Command, MMO de estrategia live. Progresión y economía. Pide liderazgo en diseño de sistemas."
+      "reason": "UX/UI en remoto para juegos de PC: flujos, prototipos y gráficos de interfaz. Pide 2+ años en juegos. Oferta en ruso, con contenido adulto."
     }
   ]
 }

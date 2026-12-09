@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:50:52Z",
+  "updated": "2026-12-09T18:50:14Z",
   "levels": {
     "bajo": "Reutilizas casi todo lo que tienes. Una hora o menos.",
     "medio": "Hay que adaptar CV y mensaje y preparar algo concreto. Media jornada.",
@@ -269,6 +269,10 @@
     "viragames:5d126fe5-4704-4330-b399-f9335871097e": {
       "level": "alto",
       "note": "Pide nivel sénior en diseño móvil, Unity y crear juegos completos con IA. La oferta está en ucraniano."
+    },
+    "ingamejob:uxui-designer-40": {
+      "level": "alto",
+      "note": "La oferta está en ruso. Pide 2+ años de UI/UX en juegos, portfolio de PC y crear los gráficos de UI hasta el asset final."
     }
   }
 }
