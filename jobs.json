@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:37:38+00:00",
+ "updated": "2026-12-09T06:45:56+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -204,23 +204,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5222025008",
-     "title": "Analytics Engineer",
-     "location": "ES - Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5222025008?gh_jid=5222025008",
-     "remote": false,
-     "posted": "2026-05-19T11:02:29-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "4626426008",
      "title": "Analytics Engineer",
      "location": "ES - Barcelona, Spain",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/4626426008?gh_jid=4626426008",
      "remote": false,
      "posted": "2025-04-10T11:59:49-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5222025008",
+     "title": "Analytics Engineer",
+     "location": "ES - Barcelona, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5222025008?gh_jid=5222025008",
+     "remote": false,
+     "posted": "2026-05-19T11:02:29-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -878,7 +878,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 36,
+   "total": 37,
    "jobs": [
     {
      "id": "744000165180820",
@@ -1139,17 +1139,6 @@
      "firstSeen": "2026-11-23T15:56:05+00:00"
     },
     {
-     "id": "5015075101",
-     "title": "Casual Mobile Level Designer - Peoplefun",
-     "location": "Dallas",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5015075101",
-     "remote": false,
-     "posted": "2026-10-23T10:41:46-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "5042795101",
      "title": "Casual Mobile Level Designer - Peoplefun",
      "location": "USA",
@@ -1161,15 +1150,15 @@
      "firstSeen": "2026-11-19T18:46:38+00:00"
     },
     {
-     "id": "5043844101",
-     "title": "Game Designer / AI Game Prototyper",
-     "location": "Warsaw",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
+     "id": "5015075101",
+     "title": "Casual Mobile Level Designer - Peoplefun",
+     "location": "Dallas",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5015075101",
      "remote": false,
-     "posted": "2026-11-23T04:37:52-05:00",
+     "posted": "2026-10-23T10:41:46-04:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-12-01T18:47:21+00:00"
+     "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
      "id": "5043846101",
@@ -1178,6 +1167,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
      "remote": false,
      "posted": "2026-11-23T04:38:26-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-01T18:47:21+00:00"
+    },
+    {
+     "id": "5043844101",
+     "title": "Game Designer / AI Game Prototyper",
+     "location": "Warsaw",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
+     "remote": false,
+     "posted": "2026-11-23T04:37:52-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
@@ -1192,17 +1192,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
-    },
-    {
-     "id": "5041467101",
-     "title": "Lead Game Designer",
-     "location": "Montreal",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041467101",
-     "remote": false,
-     "posted": "2026-11-23T11:01:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041468101",
@@ -1222,6 +1211,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
      "remote": false,
      "posted": "2026-11-23T11:00:47-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "5041467101",
+     "title": "Lead Game Designer",
+     "location": "Montreal",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041467101",
+     "remote": false,
+     "posted": "2026-11-23T11:01:00-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1249,23 +1249,23 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "5031331101",
-     "title": "Senior Game Content Designer (AI-Assisted)",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031331101",
-     "remote": false,
-     "posted": "2026-11-11T11:22:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-11T23:27:57+00:00"
-    },
-    {
      "id": "5033993101",
      "title": "Senior Game Content Designer (AI-Assisted)",
      "location": "Tbilisi",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5033993101",
      "remote": false,
      "posted": "2026-11-11T11:24:39-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-11T23:27:57+00:00"
+    },
+    {
+     "id": "5031331101",
+     "title": "Senior Game Content Designer (AI-Assisted)",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031331101",
+     "remote": false,
+     "posted": "2026-11-11T11:22:00-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-11T23:27:57+00:00"
@@ -1282,17 +1282,6 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
-     "id": "5027846101",
-     "title": "Senior Game Designer - Wordscapes - Peoplefun",
-     "location": "Dallas",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
-     "remote": false,
-     "posted": "2026-11-17T15:05:34-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-18T00:57:58+00:00"
-    },
-    {
      "id": "5027862101",
      "title": "Senior Game Designer - Wordscapes - Peoplefun",
      "location": "Remote Canada",
@@ -1304,15 +1293,15 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
-     "id": "5031309101",
-     "title": "Senior Game Economy Designer",
-     "location": "Warsaw",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031309101",
+     "id": "5027846101",
+     "title": "Senior Game Designer - Wordscapes - Peoplefun",
+     "location": "Dallas",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
      "remote": false,
-     "posted": "2026-11-09T12:50:56-05:00",
+     "posted": "2026-11-17T15:05:34-05:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-09T19:51:24+00:00"
+     "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
      "id": "5028838101",
@@ -1321,6 +1310,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5028838101",
      "remote": false,
      "posted": "2026-11-09T12:48:14-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-09T19:51:24+00:00"
+    },
+    {
+     "id": "5031309101",
+     "title": "Senior Game Economy Designer",
+     "location": "Warsaw",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031309101",
+     "remote": false,
+     "posted": "2026-11-09T12:50:56-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
@@ -1335,17 +1335,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
-    },
-    {
-     "id": "5041465101",
-     "title": "Sr. Game Economy Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
-     "remote": false,
-     "posted": "2026-11-23T10:57:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041464101",
@@ -1365,6 +1354,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041463101",
      "remote": false,
      "posted": "2026-11-23T10:56:57-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "5041465101",
+     "title": "Sr. Game Economy Designer",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
+     "remote": false,
+     "posted": "2026-11-23T10:57:00-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1436,23 +1436,23 @@
      "firstSeen": "2026-11-04T12:58:37+00:00"
     },
     {
-     "id": "4939366101",
-     "title": "Product Director (Hybrid Casual)",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
-     "remote": false,
-     "posted": "2026-07-28T03:29:33-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
      "id": "5045066101",
      "title": "Product Director (Hybrid Casual)",
      "location": "Remote Europe",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045066101",
      "remote": true,
      "posted": "2026-11-23T12:19:13-05:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "4939366101",
+     "title": "Product Director (Hybrid Casual)",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
+     "remote": false,
+     "posted": "2026-07-28T03:29:33-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -3114,23 +3114,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "8200609",
-     "title": "Game Design Director (World of Warships, PC)",
-     "location": "Nicosia",
-     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200609",
-     "remote": false,
-     "posted": "2026-09-15T03:52:01-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "8200605",
      "title": "Game Design Director (World of Warships, PC)",
      "location": "Berlin",
      "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200605",
      "remote": false,
      "posted": "2026-09-15T04:11:10-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "8200609",
+     "title": "Game Design Director (World of Warships, PC)",
+     "location": "Nicosia",
+     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200609",
+     "remote": false,
+     "posted": "2026-09-15T03:52:01-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -3204,7 +3204,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 35,
+   "total": 36,
    "jobs": []
   },
   {
