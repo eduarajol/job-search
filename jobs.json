@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:40:32+00:00",
+ "updated": "2026-12-11T06:46:54+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 163,
+   "total": 164,
    "jobs": [
     {
      "id": "5442575008",
@@ -127,23 +127,23 @@
      "firstSeen": "2026-12-04T23:55:34+00:00"
     },
     {
-     "id": "5448555008",
-     "title": "Lead UX Designer - Star Trek Fleet Command",
-     "location": "IE - Ireland",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5448555008?gh_jid=5448555008",
-     "remote": false,
-     "posted": "2026-10-12T04:46:49-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5449846008",
      "title": "Lead UX Designer - Star Trek Fleet Command",
      "location": "GB - London, United Kingdom",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5449846008?gh_jid=5449846008",
      "remote": false,
      "posted": "2026-10-12T04:46:53-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5448555008",
+     "title": "Lead UX Designer - Star Trek Fleet Command",
+     "location": "IE - Ireland",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5448555008?gh_jid=5448555008",
+     "remote": false,
+     "posted": "2026-10-12T04:46:49-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -160,23 +160,23 @@
      "firstSeen": "2026-11-14T01:28:21+00:00"
     },
     {
-     "id": "5502933008",
-     "title": "Principal UX Designer",
-     "location": "CA - Canada",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
-     "remote": false,
-     "posted": "2026-12-04T15:12:51-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
-    },
-    {
      "id": "5501436008",
      "title": "Principal UX Designer",
      "location": "US - Culver City, California, United States; US - United States",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
      "remote": false,
      "posted": "2026-12-04T15:12:50-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5502933008",
+     "title": "Principal UX Designer",
+     "location": "CA - Canada",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
+     "remote": false,
+     "posted": "2026-12-04T15:12:51-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -2884,19 +2884,8 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 192,
+   "total": 191,
    "jobs": [
-    {
-     "id": "7674322",
-     "title": "Game Designer - Unpublished R&D Product",
-     "location": "Guangzhou, China",
-     "url": "https://www.riotgames.com/en/work-with-us/job/7674322?gh_jid=7674322",
-     "remote": false,
-     "posted": "2026-03-05T05:25:07-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
     {
      "id": "7102266",
      "title": "Game Designer, Combat - Unpublished R&D Product (Contract)",
@@ -3003,6 +2992,17 @@
      "url": "https://www.riotgames.com/en/work-with-us/job/8187637?gh_jid=8187637",
      "remote": false,
      "posted": "2026-09-14T14:13:45-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "7674322",
+     "title": "Sr Manager, Game Designer 主策 - Unpublished R&D Product",
+     "location": "Guangzhou, China",
+     "url": "https://www.riotgames.com/en/work-with-us/job/7674322?gh_jid=7674322",
+     "remote": false,
+     "posted": "2026-03-05T05:25:07-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
