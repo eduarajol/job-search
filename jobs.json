@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:46:59+00:00",
+ "updated": "2026-12-13T18:46:57+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1881,9 +1881,198 @@
    "domain": "productmadness.com",
    "careers": "https://careers.aristocrat.com/en/",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T00:15:52+00:00",
+   "total": 40,
+   "jobs": [
+    {
+     "id": "R0023071",
+     "title": "AI Engineer",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/ML-Engineer_R0023071",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-03T18:47:27+00:00"
+    },
+    {
+     "id": "R0019205-1",
+     "title": "Animator",
+     "location": "Spain (Barcelona)",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/UI-Animator_R0019205-1",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-29T00:15:52+00:00"
+    },
+    {
+     "id": "R0023038",
+     "title": "Associate Product Analyst",
+     "location": "Spain (Barcelona)",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/Associate-Product-Analyst_R0023038",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-05T15:55:11+00:00"
+    },
+    {
+     "id": "R0023293-1",
+     "title": "Associate Technical Product Owner",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Associate-Technical-Product-Owner_R0023293-1",
+     "remote": false,
+     "posted": "2026-12-07",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-13T18:46:57+00:00"
+    },
+    {
+     "id": "R0023128-1",
+     "title": "Data Scientist",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Data-Scientist_R0023128-1",
+     "remote": false,
+     "posted": "2026-12-03",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-06T12:55:34+00:00"
+    },
+    {
+     "id": "R0023496",
+     "title": "GameOps Intern (3-Month Internship)",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/GameOps-Intern--3-Month-Internship-_R0023496",
+     "remote": false,
+     "posted": "2026-12-03",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-04T14:43:12+00:00"
+    },
+    {
+     "id": "R0022972",
+     "title": "Growth Data Scientist",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Growth-Data-Scientist_R0022972",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-06T12:55:34+00:00"
+    },
+    {
+     "id": "R0023150-1",
+     "title": "Junior Game Economy Manager",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Junior-Game-Economy-Manager_R0023150-1",
+     "remote": false,
+     "posted": "2026-11-24",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-24T15:51:12+00:00"
+    },
+    {
+     "id": "R0022488",
+     "title": "MLOps Engineer",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/ML-Engineer_R0022488",
+     "remote": false,
+     "posted": "2026-12-01",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-29T00:15:52+00:00"
+    },
+    {
+     "id": "R0023079",
+     "title": "Principal Tech Artist",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Principal-Tech-Artist_R0023079",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-10T22:22:18+00:00"
+    },
+    {
+     "id": "R0023103-1",
+     "title": "Product Manager",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Product-Manager_R0023103-1",
+     "remote": false,
+     "posted": "2026-12-07",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-13T18:46:57+00:00"
+    },
+    {
+     "id": "R0023070",
+     "title": "Senior AI Engineer",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-ML-Engineer_R0023070",
+     "remote": false,
+     "posted": "2026-11-19",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-03T18:47:27+00:00"
+    },
+    {
+     "id": "R0022377",
+     "title": "Senior Associate Game Ops Manager",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Associate-Game-Ops-Manager_R0022377",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-29T00:15:52+00:00"
+    },
+    {
+     "id": "R0023068",
+     "title": "Senior Data Scientist",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Data-Scientist_R0023068",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-06T12:55:34+00:00"
+    },
+    {
+     "id": "R0023296-1",
+     "title": "Senior Game BI Specialist",
+     "location": "Spain (Barcelona)",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/Senior-Game-BI-Specialist_R0023296-1",
+     "remote": false,
+     "posted": "2026-12-11",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-13T18:46:57+00:00"
+    },
+    {
+     "id": "R0023047",
+     "title": "Senior Games Producer",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Games-Producer_R0023047",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-05T15:55:11+00:00"
+    },
+    {
+     "id": "R0022927",
+     "title": "Stochastic Modelling Specialist",
+     "location": "Barcelona, Spain",
+     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Stochastic-Modelling-Specialist_R0022927",
+     "remote": false,
+     "posted": "2026-11-17",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-17T18:46:29+00:00"
+    }
+   ]
   },
   {
    "id": "bandainamco",
@@ -3302,7 +3491,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 387,
+   "total": 392,
    "jobs": [
     {
      "id": "37815",
@@ -3349,17 +3538,6 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
-     "id": "31365",
-     "title": "Level Designer",
-     "location": "Singapore, Singapore, Singapore",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
-     "remote": false,
-     "posted": "2026-12-09T10:30:13+00:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
      "id": "37694",
      "title": "Level Designer",
      "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -3399,6 +3577,17 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoe-level-designer/",
      "remote": false,
      "posted": "2026-09-17T10:32:08+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "31365",
+     "title": "Level Designer",
+     "location": "Singapore, Singapore, Singapore",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
+     "remote": false,
+     "posted": "2026-12-09T10:30:13+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -4336,7 +4525,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 66,
+   "total": 67,
    "jobs": [
     {
      "id": "account-manager-italian-speaking-europe-53015-29516",
@@ -4683,7 +4872,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-10",
+     "posted": "2026-12-09",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -4697,7 +4886,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-10",
+     "posted": "2026-12-09",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
@@ -4711,7 +4900,7 @@
      "location": "Remote, Ukraine",
      "url": "https://ingamejob.com/en/job/ai-prototype-game-designer",
      "remote": true,
-     "posted": "2026-11-15",
+     "posted": "2026-11-13",
      "employer": "Mind Studios Games",
      "level": "Middle",
      "employment": "Freelance",
