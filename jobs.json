@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:13:34+00:00",
+ "updated": "2026-12-13T06:46:59+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -2362,7 +2362,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 292,
+   "total": 293,
    "jobs": [
     {
      "id": "216318",
@@ -4278,10 +4278,9 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "ok",
-   "since": "2026-10-29T14:16:28+00:00",
-   "total": 5,
-   "jobs": []
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "jobs": null
   },
   {
    "id": "marvelstudios",
