@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:46:58+00:00",
+ "updated": "2026-12-13T01:13:34+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -4278,9 +4278,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 5,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
@@ -4655,7 +4656,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
      "remote": true,
-     "posted": "2026-12-05",
+     "posted": "2026-12-06",
      "employer": "Dewais",
      "level": "Senior",
      "employment": "Part time",
@@ -4669,7 +4670,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-11-28",
+     "posted": "2026-11-29",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4683,7 +4684,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-09",
+     "posted": "2026-12-10",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -4697,7 +4698,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-09",
+     "posted": "2026-12-10",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
@@ -4711,7 +4712,7 @@
      "location": "Remote, Ukraine",
      "url": "https://ingamejob.com/en/job/ai-prototype-game-designer",
      "remote": true,
-     "posted": "2026-11-14",
+     "posted": "2026-11-15",
      "employer": "Mind Studios Games",
      "level": "Middle",
      "employment": "Freelance",
