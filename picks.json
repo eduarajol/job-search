@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-14T06:49:10Z",
-  "basedOn": "2026-12-14T06:47:04+00:00",
+  "updated": "2026-12-14T18:50:32Z",
+  "basedOn": "2026-12-14T18:46:59+00:00",
   "picks": [
-    {
-      "key": "scopely:5449845008",
-      "fit": "Media",
-      "reason": "Lead UX en Star Trek Fleet Command, MMO de estrategia 4X live-service. Flujos, wireframes y prototipos. Pide liderazgo en UX de juegos."
-    },
     {
       "key": "ubisoft-mobile:744000158059429",
       "fit": "Media",
@@ -16,6 +11,11 @@
       "key": "userwise:0853FED995",
       "fit": "Media",
       "reason": "Lead UI/UX en remoto para un F2P móvil casual con IP conocida: flujos, wireframes y prototipos. Pide experiencia senior en juegos lanzados."
+    },
+    {
+      "key": "scopely:5447712008",
+      "fit": "Baja",
+      "reason": "Principal UX en Monopoly GO! (Barcelona): visión UX y mentoría en un F2P móvil masivo. Pide 8+ años de UX en juegos."
     },
     {
       "key": "voodoo:d633533c-ac08-440e-a6b6-33351b3ad005",
@@ -28,19 +28,19 @@
       "reason": "Game Designer y product builder en remoto para juegos móviles con IA: conceptos, KPIs y prototipos. Pide 6+ años en juegos móviles."
     },
     {
-      "key": "ingamejob:game-design-consultant-camera-controlled-fitness-games",
-      "fit": "Baja",
-      "reason": "Consultoría remota a tiempo parcial: FTUE, progresión y specs para minijuegos fitness móviles. Pide 5+ años en móvil casual y ucraniano."
-    },
-    {
       "key": "outfit7:7823877003",
       "fit": "Baja",
       "reason": "Senior Game Designer de juegos casual de Talking Tom, Barcelona o Ljubljana. Pide 5+ años, títulos móviles lanzados y Unity."
     },
     {
-      "key": "scopely:5447712008",
+      "key": "ingamejob:game-designer-ai-native",
       "fit": "Baja",
-      "reason": "Principal UX en Monopoly GO! (Barcelona): visión UX y mentoría en un F2P móvil masivo. Pide 8+ años de UX en juegos."
+      "reason": "Game Designer remoto en F2P casual móvil: features, core loop y prototipos con IA. Pide 3+ años en móvil y un juego lanzado. Oferta en ucraniano."
+    },
+    {
+      "key": "ingamejob:game-design-consultant-camera-controlled-fitness-games",
+      "fit": "Baja",
+      "reason": "Consultoría remota a tiempo parcial: FTUE, progresión y specs para minijuegos fitness móviles. Pide 5+ años en móvil casual y ucraniano."
     },
     {
       "key": "ingamejob:game-designer-537",
