@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:46:59+00:00",
+ "updated": "2026-12-15T01:27:06+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1553,7 +1553,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 36,
+   "total": 35,
    "jobs": [
     {
      "id": "6270839004",
@@ -2214,7 +2214,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T20:11:37+00:00",
-   "total": 48,
+   "total": 49,
    "jobs": [
     {
      "id": "R028379",
@@ -2285,7 +2285,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 300,
+   "total": 296,
    "jobs": [
     {
      "id": "216318",
@@ -2488,7 +2488,7 @@
     {
      "id": "216474",
      "title": "Game Designer - EA Sports FC",
-     "location": "Vancouver, Canada",
+     "location": "Orlando, United States of America",
      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Game-Designer/216474",
      "remote": false,
      "posted": null,
@@ -2594,17 +2594,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T06:47:28+00:00"
-    },
-    {
-     "id": "216286",
-     "title": "Quality Designer Co-op (Summer 2027)",
-     "location": "Vancouver, Canada",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Quality-Designer-Co-op/216286",
-     "remote": false,
-     "posted": null,
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-30T18:46:33+00:00"
     },
     {
      "id": "216160",
@@ -2752,7 +2741,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 194,
+   "total": 193,
    "jobs": [
     {
      "id": "7102266",
@@ -3714,7 +3703,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 11,
+   "total": 8,
    "jobs": [
     {
      "id": "7361228f-02ca-43ed-b2b6-5c3ab1c6bd7b",
@@ -4156,7 +4145,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 5,
+   "total": 7,
    "jobs": [
     {
      "id": "4757465005",
@@ -4179,6 +4168,28 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-29T14:16:28+00:00"
+    },
+    {
+     "id": "4764428005",
+     "title": "Lead Combat Designer",
+     "location": "Remote/Flexible - United States",
+     "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4764428005",
+     "remote": true,
+     "posted": "2026-12-14T15:40:25-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-15T01:27:06+00:00"
+    },
+    {
+     "id": "4763350005",
+     "title": "Lead Narrative Designer",
+     "location": "Remote/Flexible - United States",
+     "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4763350005",
+     "remote": true,
+     "posted": "2026-12-14T15:25:55-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-15T01:27:06+00:00"
     }
    ]
   },
@@ -4212,9 +4223,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 5,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
@@ -4589,7 +4601,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
      "remote": true,
-     "posted": "2026-12-07",
+     "posted": "2026-12-08",
      "employer": "Dewais",
      "level": "Senior",
      "employment": "Part time",
@@ -4603,7 +4615,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-11-30",
+     "posted": "2026-12-01",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4617,7 +4629,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-09",
+     "posted": "2026-12-10",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -4631,7 +4643,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/lead-game-designer-133",
      "remote": true,
-     "posted": "2026-12-14",
+     "posted": "2026-12-15",
      "employer": "Junkineering",
      "employment": "Full time",
      "design": true,
@@ -4644,7 +4656,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-09",
+     "posted": "2026-12-10",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
