@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:43:13+00:00",
+ "updated": "2026-12-15T13:17:59+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 153,
+   "total": 155,
    "jobs": [
     {
      "id": "5388806008",
@@ -83,23 +83,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5502926008",
-     "title": "Lead UI Designer",
-     "location": "CA - Canada",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502926008?gh_jid=5502926008",
-     "remote": false,
-     "posted": "2026-12-04T15:07:30-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
-    },
-    {
      "id": "5500836008",
      "title": "Lead UI Designer",
      "location": "US - Culver City, California, United States; US - United States",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
      "remote": false,
      "posted": "2026-12-04T15:07:29-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5502926008",
+     "title": "Lead UI Designer",
+     "location": "CA - Canada",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502926008?gh_jid=5502926008",
+     "remote": false,
+     "posted": "2026-12-04T15:07:30-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -116,23 +116,23 @@
      "firstSeen": "2026-11-14T01:28:21+00:00"
     },
     {
-     "id": "5502933008",
-     "title": "Principal UX Designer",
-     "location": "CA - Canada",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
-     "remote": false,
-     "posted": "2026-12-04T15:12:51-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
-    },
-    {
      "id": "5501436008",
      "title": "Principal UX Designer",
      "location": "US - Culver City, California, United States; US - United States",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
      "remote": false,
      "posted": "2026-12-04T15:12:50-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5502933008",
+     "title": "Principal UX Designer",
+     "location": "CA - Canada",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
+     "remote": false,
+     "posted": "2026-12-04T15:12:51-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -457,6 +457,17 @@
      "firstSeen": "2026-11-12T13:44:56+00:00"
     },
     {
+     "id": "5455004008",
+     "title": "Senior Engineer - Quality - MONOPOLY GO!",
+     "location": "ES - Barcelona, Spain; ES - Seville, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5455004008?gh_jid=5455004008",
+     "remote": false,
+     "posted": "2026-10-19T14:10:10-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
      "id": "5368795008",
      "title": "Senior Engineer, Graphics - Unannounced Project",
      "location": "ES - Barcelona, Spain",
@@ -479,23 +490,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5420171008",
-     "title": "Senior Identity Security Engineer",
-     "location": "ES - Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5420171008?gh_jid=5420171008",
-     "remote": false,
-     "posted": "2026-09-21T14:00:34-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5434025008",
      "title": "Senior Identity Security Engineer",
      "location": "ES - Barcelona, Spain",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5434025008?gh_jid=5434025008",
      "remote": false,
      "posted": "2026-10-07T23:09:04-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5420171008",
+     "title": "Senior Identity Security Engineer",
+     "location": "ES - Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5420171008?gh_jid=5420171008",
+     "remote": false,
+     "posted": "2026-09-21T14:00:34-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -540,17 +551,6 @@
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5454917008?gh_jid=5454917008",
      "remote": false,
      "posted": "2026-10-16T10:27:55-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "5455004008",
-     "title": "Senior Quality Engineer - MONOPOLY GO!",
-     "location": "ES - Barcelona, Spain; ES - Seville, Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5455004008?gh_jid=5455004008",
-     "remote": false,
-     "posted": "2026-10-19T14:10:10-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -1025,7 +1025,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-28T17:49:21+00:00",
-   "total": 103,
+   "total": 100,
    "jobs": [
     {
      "id": "5043843101",
@@ -1083,17 +1083,6 @@
      "firstSeen": "2026-12-10T18:45:40+00:00"
     },
     {
-     "id": "5041466101",
-     "title": "Lead Game Designer",
-     "location": "Toronto",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
-     "remote": false,
-     "posted": "2026-11-23T11:00:47-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
      "id": "5041467101",
      "title": "Lead Game Designer",
      "location": "Montreal",
@@ -1111,6 +1100,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
      "remote": false,
      "posted": "2026-11-23T11:01:12-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "5041466101",
+     "title": "Lead Game Designer",
+     "location": "Toronto",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
+     "remote": false,
+     "posted": "2026-11-23T11:00:47-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1171,17 +1171,6 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
-     "id": "5027846101",
-     "title": "Senior Game Designer - Wordscapes - Peoplefun",
-     "location": "Dallas",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
-     "remote": false,
-     "posted": "2026-11-17T15:05:34-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-18T00:57:58+00:00"
-    },
-    {
      "id": "5027862101",
      "title": "Senior Game Designer - Wordscapes - Peoplefun",
      "location": "Remote Canada",
@@ -1193,15 +1182,15 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
-     "id": "5031308101",
-     "title": "Senior Game Economy Designer",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
+     "id": "5027846101",
+     "title": "Senior Game Designer - Wordscapes - Peoplefun",
+     "location": "Dallas",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
      "remote": false,
-     "posted": "2026-11-09T12:49:14-05:00",
+     "posted": "2026-11-17T15:05:34-05:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-09T19:51:24+00:00"
+     "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
      "id": "5028838101",
@@ -1210,6 +1199,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5028838101",
      "remote": false,
      "posted": "2026-11-09T12:48:14-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-09T19:51:24+00:00"
+    },
+    {
+     "id": "5031308101",
+     "title": "Senior Game Economy Designer",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
+     "remote": false,
+     "posted": "2026-11-09T12:49:14-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
@@ -1292,23 +1292,23 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "4988636101",
-     "title": "Fraud Analyst",
-     "location": "Remote Europe",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988636101",
-     "remote": true,
-     "posted": "2026-09-28T09:54:28-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4988610101",
      "title": "Fraud Analyst",
      "location": "Barcelona",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
      "remote": false,
      "posted": "2026-09-28T09:45:46-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4988636101",
+     "title": "Fraud Analyst",
+     "location": "Remote Europe",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988636101",
+     "remote": true,
+     "posted": "2026-09-28T09:54:28-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1325,6 +1325,17 @@
      "firstSeen": "2026-11-04T12:58:37+00:00"
     },
     {
+     "id": "4939366101",
+     "title": "Product Director (Hybrid Casual)",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
+     "remote": false,
+     "posted": "2026-07-28T03:29:33-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
      "id": "5045066101",
      "title": "Product Director (Hybrid Casual)",
      "location": "Remote Europe",
@@ -1336,12 +1347,12 @@
      "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
-     "id": "4939366101",
-     "title": "Product Director (Hybrid Casual)",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
-     "remote": false,
-     "posted": "2026-07-28T03:29:33-04:00",
+     "id": "5045065101",
+     "title": "Product Director (Midcore Direction)",
+     "location": "Remote Europe",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045065101",
+     "remote": true,
+     "posted": "2026-11-23T12:18:14-05:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1356,17 +1367,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-11-18T13:55:13+00:00"
-    },
-    {
-     "id": "5045065101",
-     "title": "Product Director (Midcore Direction)",
-     "location": "Remote Europe",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045065101",
-     "remote": true,
-     "posted": "2026-11-23T12:18:14-05:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "4965757101",
@@ -1553,7 +1553,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 35,
+   "total": 33,
    "jobs": [
     {
      "id": "6270839004",
@@ -2062,7 +2062,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:49:21+00:00",
-   "total": 2,
+   "total": 1,
    "jobs": []
   },
   {
@@ -2077,7 +2077,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 47,
+   "total": 46,
    "jobs": [
     {
      "id": "R028072",
@@ -2285,7 +2285,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 297,
+   "total": 294,
    "jobs": [
     {
      "id": "216318",
@@ -2715,17 +2715,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
-    },
-    {
-     "id": "216571",
-     "title": "Software Engineer Intern - Automation",
-     "location": "Madrid, Spain",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern-Automation/216571",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-02T14:26:57+00:00"
     }
    ]
   },
@@ -2741,7 +2730,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 193,
+   "total": 191,
    "jobs": [
     {
      "id": "7102266",
@@ -2878,7 +2867,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 22,
+   "total": 21,
    "jobs": [
     {
      "id": "8200609",
@@ -2971,7 +2960,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 32,
+   "total": 31,
    "jobs": []
   },
   {
@@ -3225,7 +3214,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 392,
+   "total": 382,
    "jobs": [
     {
      "id": "37815",
@@ -3500,6 +3489,17 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
+     "id": "36186",
+     "title": "Technical Designer (Remote) - Talent Pipeline",
+     "location": "Czechia",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgJ-technical-designer-remote-talent-pipeline/",
+     "remote": true,
+     "posted": "2026-06-06T10:32:06+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
      "id": "36187",
      "title": "Technical Designer (Remote) - Talent Pipeline",
      "location": "Netherlands",
@@ -3517,17 +3517,6 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgc-technical-designer-remote-talent-pipeline/",
      "remote": true,
      "posted": "2026-06-06T10:32:11+01:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "36186",
-     "title": "Technical Designer (Remote) - Talent Pipeline",
-     "location": "Czechia",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgJ-technical-designer-remote-talent-pipeline/",
-     "remote": true,
-     "posted": "2026-06-06T10:32:06+01:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -3980,7 +3969,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 63,
+   "total": 60,
    "jobs": [
     {
      "id": "744000163655760",
@@ -3994,15 +3983,15 @@
      "firstSeen": "2026-11-25T15:34:17+00:00"
     },
     {
-     "id": "744000160969830",
+     "id": "744000167123310",
      "title": "Senior Cinematic Designer",
      "location": "Boston, MA, United States",
-     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000160969830",
+     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000167123310",
      "remote": false,
-     "posted": "2026-11-10T21:15:17.393Z",
+     "posted": "2026-12-15T10:27:57.685Z",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-10T22:22:18+00:00"
+     "firstSeen": "2026-12-15T13:17:59+00:00"
     },
     {
      "id": "744000158050965",
@@ -4060,7 +4049,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 183,
+   "total": 181,
    "jobs": [
     {
      "id": "6098184004",
@@ -4450,6 +4439,17 @@
      "firstSeen": "2026-12-07T22:56:05+00:00"
     },
     {
+     "id": "penetration-testing-consultant-asia-pacific-53688-29533",
+     "title": "Penetration Testing Consultant",
+     "location": "Barcelona, Asia Pacific",
+     "url": "https://www.pentasia.com/careers/penetration-testing-consultant-asia-pacific-53688-29533",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-15T13:17:59+00:00"
+    },
+    {
      "id": "performance-marketing-manager-b2b-europe-48230-29460",
      "title": "Performance Marketing Manager (B2B)",
      "location": "Remote, Europe",
@@ -4569,17 +4569,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-10-29T14:16:28+00:00"
-    },
-    {
-     "id": "technical-product-manager-remote-48206-29458",
-     "title": "Technical Product Manager",
-     "location": "Remote, Remote",
-     "url": "https://www.pentasia.com/careers/technical-product-manager-remote-48206-29458",
-     "remote": true,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-29T14:16:28+00:00"
     }
    ]
   },
@@ -4629,7 +4618,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-10",
+     "posted": "2026-12-09",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
