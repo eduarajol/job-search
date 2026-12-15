@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:27:06+00:00",
+ "updated": "2026-12-15T06:43:13+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 154,
+   "total": 153,
    "jobs": [
     {
      "id": "5388806008",
@@ -61,17 +61,6 @@
      "firstSeen": "2026-12-07T16:56:39+00:00"
     },
     {
-     "id": "5388807008",
-     "title": "Lead Systems Designer - Star Trek Fleet Command",
-     "location": "IE - Dublin, Ireland",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
-     "remote": false,
-     "posted": "2026-08-13T06:54:47-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5379017008",
      "title": "Lead Systems Designer - Star Trek Fleet Command",
      "location": "GB - London, United Kingdom",
@@ -83,15 +72,15 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5500836008",
-     "title": "Lead UI Designer",
-     "location": "US - Culver City, California, United States; US - United States",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
+     "id": "5388807008",
+     "title": "Lead Systems Designer - Star Trek Fleet Command",
+     "location": "IE - Dublin, Ireland",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
      "remote": false,
-     "posted": "2026-12-04T15:07:29-05:00",
+     "posted": "2026-08-13T06:54:47-04:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
+     "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
      "id": "5502926008",
@@ -100,6 +89,17 @@
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5502926008?gh_jid=5502926008",
      "remote": false,
      "posted": "2026-12-04T15:07:30-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5500836008",
+     "title": "Lead UI Designer",
+     "location": "US - Culver City, California, United States; US - United States",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
+     "remote": false,
+     "posted": "2026-12-04T15:07:29-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -116,23 +116,23 @@
      "firstSeen": "2026-11-14T01:28:21+00:00"
     },
     {
-     "id": "5501436008",
-     "title": "Principal UX Designer",
-     "location": "US - Culver City, California, United States; US - United States",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
-     "remote": false,
-     "posted": "2026-12-04T15:12:50-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
-    },
-    {
      "id": "5502933008",
      "title": "Principal UX Designer",
      "location": "CA - Canada",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
      "remote": false,
      "posted": "2026-12-04T15:12:51-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5501436008",
+     "title": "Principal UX Designer",
+     "location": "US - Culver City, California, United States; US - United States",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
+     "remote": false,
+     "posted": "2026-12-04T15:12:50-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -1039,12 +1039,12 @@
      "firstSeen": "2026-11-23T15:56:05+00:00"
     },
     {
-     "id": "5043846101",
+     "id": "5043845101",
      "title": "Game Designer / AI Game Prototyper",
-     "location": "Tbilisi",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043845101",
      "remote": false,
-     "posted": "2026-11-23T04:38:26-05:00",
+     "posted": "2026-11-23T04:37:54-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
@@ -1061,12 +1061,12 @@
      "firstSeen": "2026-12-01T18:47:21+00:00"
     },
     {
-     "id": "5043845101",
+     "id": "5043846101",
      "title": "Game Designer / AI Game Prototyper",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043845101",
+     "location": "Tbilisi",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
      "remote": false,
-     "posted": "2026-11-23T04:37:54-05:00",
+     "posted": "2026-11-23T04:38:26-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
@@ -1083,12 +1083,12 @@
      "firstSeen": "2026-12-10T18:45:40+00:00"
     },
     {
-     "id": "5041468101",
+     "id": "5041466101",
      "title": "Lead Game Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
+     "location": "Toronto",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
      "remote": false,
-     "posted": "2026-11-23T11:01:12-05:00",
+     "posted": "2026-11-23T11:00:47-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1105,12 +1105,12 @@
      "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
-     "id": "5041466101",
+     "id": "5041468101",
      "title": "Lead Game Designer",
-     "location": "Toronto",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
      "remote": false,
-     "posted": "2026-11-23T11:00:47-05:00",
+     "posted": "2026-11-23T11:01:12-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1160,6 +1160,17 @@
      "firstSeen": "2026-11-11T23:27:57+00:00"
     },
     {
+     "id": "5040702101",
+     "title": "Senior Game Designer - Wordscapes - Peoplefun",
+     "location": "Remote USA",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5040702101",
+     "remote": true,
+     "posted": "2026-11-17T15:12:10-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-18T00:57:58+00:00"
+    },
+    {
      "id": "5027846101",
      "title": "Senior Game Designer - Wordscapes - Peoplefun",
      "location": "Dallas",
@@ -1182,15 +1193,15 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
-     "id": "5040702101",
-     "title": "Senior Game Designer - Wordscapes - Peoplefun",
-     "location": "Remote USA",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5040702101",
-     "remote": true,
-     "posted": "2026-11-17T15:12:10-05:00",
+     "id": "5031308101",
+     "title": "Senior Game Economy Designer",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
+     "remote": false,
+     "posted": "2026-11-09T12:49:14-05:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-18T00:57:58+00:00"
+     "firstSeen": "2026-11-09T19:51:24+00:00"
     },
     {
      "id": "5028838101",
@@ -1199,17 +1210,6 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5028838101",
      "remote": false,
      "posted": "2026-11-09T12:48:14-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-09T19:51:24+00:00"
-    },
-    {
-     "id": "5031308101",
-     "title": "Senior Game Economy Designer",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
-     "remote": false,
-     "posted": "2026-11-09T12:49:14-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
@@ -1224,6 +1224,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
+    },
+    {
+     "id": "5041465101",
+     "title": "Sr. Game Economy Designer",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
+     "remote": false,
+     "posted": "2026-11-23T10:57:00-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041464101",
@@ -1243,17 +1254,6 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041463101",
      "remote": false,
      "posted": "2026-11-23T10:56:57-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
-     "id": "5041465101",
-     "title": "Sr. Game Economy Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
-     "remote": false,
-     "posted": "2026-11-23T10:57:00-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -2285,7 +2285,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 296,
+   "total": 297,
    "jobs": [
     {
      "id": "216318",
@@ -2631,7 +2631,7 @@
     {
      "id": "216974",
      "title": "Senior Game Designer - Social Daily Puzzle Games",
-     "location": "Vancouver, Canada",
+     "location": "Montreal, Canada",
      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Senior-Game-Designer-EAX/216974",
      "remote": false,
      "posted": null,
@@ -2925,23 +2925,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "8159183",
-     "title": "UI Designer (World of Warships, PC)",
-     "location": "Belgrade",
-     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8159183",
-     "remote": false,
-     "posted": "2026-10-05T05:26:42-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "8159188",
      "title": "UI Designer (World of Warships, PC)",
      "location": "Nicosia",
      "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8159188",
      "remote": false,
      "posted": "2026-10-05T05:59:52-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "8159183",
+     "title": "UI Designer (World of Warships, PC)",
+     "location": "Belgrade",
+     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8159183",
+     "remote": false,
+     "posted": "2026-10-05T05:26:42-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
