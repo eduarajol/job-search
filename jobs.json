@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:17:59+00:00",
+ "updated": "2026-12-15T18:46:50+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -698,7 +698,7 @@
      "location": "London, London, United Kingdom; Barcelona, Spain; Stockholm, Stockholm County, Sweden",
      "url": "https://xboxgaming.wd1.myworkdayjobs.com/King_External_Careers/job/London---King---Ampersand/Senior-Director--People-Consulting_R028393",
      "remote": false,
-     "posted": "2026-11-24T00:00:00.000+0000",
+     "posted": "2026-12-15T00:00:00.000+0000",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-24T18:46:07+00:00"
@@ -2195,7 +2195,7 @@
      "location": "London, London, United Kingdom; Barcelona, Spain; Stockholm, Stockholm County, Sweden",
      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/London---King---Ampersand/Senior-Director--People-Consulting_R028393-1",
      "remote": false,
-     "posted": "2026-11-24T00:00:00.000+0000",
+     "posted": "2026-12-15T00:00:00.000+0000",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-24T18:46:07+00:00"
@@ -2214,7 +2214,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T20:11:37+00:00",
-   "total": 49,
+   "total": 48,
    "jobs": [
     {
      "id": "R028379",
@@ -2285,7 +2285,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 294,
+   "total": 296,
    "jobs": [
     {
      "id": "216318",
@@ -2663,7 +2663,7 @@
     },
     {
      "id": "216332",
-     "title": "Technical Designer (TFT 12 months)",
+     "title": "Technical Designer",
      "location": "Vancouver, Canada",
      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Designer-12-mo-TFT/216332",
      "remote": false,
@@ -2706,15 +2706,48 @@
      "firstSeen": "2026-11-24T03:19:52+00:00"
     },
     {
-     "id": "216690",
-     "title": "UX Lead (Apex Legends)",
+     "id": "216570",
+     "title": "UX Lead",
      "location": "Los Angeles - Chatsworth, United States of America",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/UX-Lead-Apex-Legends/216690",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/UX-Lead/216570",
      "remote": false,
      "posted": null,
      "design": true,
      "local": false,
-     "firstSeen": "2026-12-01T18:47:21+00:00"
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "216913",
+     "title": "Localization Tester II - Danish",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Localization-Tester-II-Danish/216913",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-15T18:46:50+00:00"
+    },
+    {
+     "id": "216912",
+     "title": "Localization Tester II - French",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Localization-Tester-II-French/216912",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-15T18:46:50+00:00"
+    },
+    {
+     "id": "216812",
+     "title": "Total Rewards Administrator",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Total-Rewards-Administrator/216812",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-15T18:46:50+00:00"
     }
    ]
   },
@@ -2867,19 +2900,8 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 21,
+   "total": 20,
    "jobs": [
-    {
-     "id": "8200609",
-     "title": "Game Design Director (World of Warships, PC)",
-     "location": "Nicosia",
-     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200609",
-     "remote": false,
-     "posted": "2026-09-15T03:52:01-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
     {
      "id": "8200605",
      "title": "Game Design Director (World of Warships, PC)",
@@ -2887,6 +2909,17 @@
      "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200605",
      "remote": false,
      "posted": "2026-09-15T04:11:10-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "8200609",
+     "title": "Game Design Director (World of Warships, PC)",
+     "location": "Nicosia",
+     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200609",
+     "remote": false,
+     "posted": "2026-09-15T03:52:01-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -4049,7 +4082,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 181,
+   "total": 184,
    "jobs": [
     {
      "id": "6098184004",
@@ -4109,7 +4142,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 57,
+   "total": 58,
    "jobs": [
     {
      "id": "4426184009",
@@ -4632,7 +4665,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/lead-game-designer-133",
      "remote": true,
-     "posted": "2026-12-15",
+     "posted": "2026-12-14",
      "employer": "Junkineering",
      "employment": "Full time",
      "design": true,
@@ -4645,7 +4678,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-10",
+     "posted": "2026-12-09",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
