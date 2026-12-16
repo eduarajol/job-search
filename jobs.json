@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:07:30+00:00",
+ "updated": "2026-12-16T06:47:08+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -823,7 +823,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 27,
+   "total": 24,
    "jobs": [
     {
      "id": "744000165180820",
@@ -2296,7 +2296,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 297,
+   "total": 298,
    "jobs": [
     {
      "id": "216318",
@@ -2774,7 +2774,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 190,
+   "total": 193,
    "jobs": [
     {
      "id": "7102266",
@@ -2799,6 +2799,17 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
+     "id": "8304778",
+     "title": "Senior Game Designer, Characters - VALORANT",
+     "location": "Los Angeles, USA; Mercer Island, USA",
+     "url": "https://www.riotgames.com/en/work-with-us/job/8304778?gh_jid=8304778",
+     "remote": false,
+     "posted": "2026-12-15T20:51:41-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-16T06:47:08+00:00"
+    },
+    {
      "id": "8302320",
      "title": "Senior Game Designer, Combat – Unpublished R&D Product",
      "location": "Shanghai, China",
@@ -2808,6 +2819,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "8460955",
+     "title": "Senior Game Designer, Competitive Systems - VALORANT",
+     "location": "Los Angeles, USA; Mercer Island, USA",
+     "url": "https://www.riotgames.com/en/work-with-us/job/8460955?gh_jid=8460955",
+     "remote": false,
+     "posted": "2026-12-15T20:53:39-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-16T06:47:08+00:00"
     },
     {
      "id": "8469680",
@@ -3004,7 +3026,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 31,
+   "total": 33,
    "jobs": []
   },
   {
@@ -3258,7 +3280,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 382,
+   "total": 381,
    "jobs": [
     {
      "id": "37815",
@@ -3305,17 +3327,6 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
-     "id": "31365",
-     "title": "Level Designer",
-     "location": "Singapore, Singapore, Singapore",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
-     "remote": false,
-     "posted": "2026-12-09T10:30:13+00:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
      "id": "37694",
      "title": "Level Designer",
      "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -3355,6 +3366,17 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoe-level-designer/",
      "remote": false,
      "posted": "2026-09-17T10:32:08+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "31365",
+     "title": "Level Designer",
+     "location": "Singapore, Singapore, Singapore",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
+     "remote": false,
+     "posted": "2026-12-09T10:30:13+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
