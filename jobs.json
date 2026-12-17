@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:46:51+00:00",
+ "updated": "2026-12-17T12:54:24+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -812,54 +812,8 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 14,
-   "jobs": [
-    {
-     "id": "744000165180820",
-     "title": "Lead Gameplay Designer",
-     "location": "Barcelona, CT, Spain",
-     "url": "https://jobs.smartrecruiters.com/Gameloft/744000165180820",
-     "remote": false,
-     "posted": "2026-12-04T08:07:47.188Z",
-     "design": true,
-     "local": true,
-     "firstSeen": "2026-12-04T14:43:12+00:00"
-    },
-    {
-     "id": "744000164350449",
-     "title": "Lead UI Artist - New IP",
-     "location": "Barcelona, CT, Spain",
-     "url": "https://jobs.smartrecruiters.com/Gameloft/744000164350449",
-     "remote": false,
-     "posted": "2026-11-30T16:21:02.530Z",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-30T16:52:30+00:00"
-    },
-    {
-     "id": "744000158285779",
-     "title": "Lead UI Artist [Freelance]",
-     "location": "Barcelona, CT, Spain",
-     "url": "https://jobs.smartrecruiters.com/Gameloft/744000158285779",
-     "remote": true,
-     "posted": "2026-10-28T12:48:35.922Z",
-     "freelance": true,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "744000164785109",
-     "title": "Lead VFX Artist",
-     "location": "Barcelona, CT, Spain",
-     "url": "https://jobs.smartrecruiters.com/Gameloft/744000164785109",
-     "remote": false,
-     "posted": "2026-12-02T12:29:16.225Z",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-02T14:26:57+00:00"
-    }
-   ]
+   "total": 0,
+   "jobs": []
   },
   {
    "id": "ubisoft",
@@ -992,7 +946,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-28T17:49:21+00:00",
-   "total": 97,
+   "total": 96,
    "jobs": [
     {
      "id": "5043843101",
@@ -1004,17 +958,6 @@
      "design": true,
      "local": true,
      "firstSeen": "2026-11-23T15:56:05+00:00"
-    },
-    {
-     "id": "5043846101",
-     "title": "Game Designer / AI Game Prototyper",
-     "location": "Tbilisi",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
-     "remote": false,
-     "posted": "2026-11-23T04:38:26-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-01T18:47:21+00:00"
     },
     {
      "id": "5043844101",
@@ -1034,6 +977,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043845101",
      "remote": false,
      "posted": "2026-11-23T04:37:54-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-01T18:47:21+00:00"
+    },
+    {
+     "id": "5043846101",
+     "title": "Game Designer / AI Game Prototyper",
+     "location": "Tbilisi",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
+     "remote": false,
+     "posted": "2026-11-23T04:38:26-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
@@ -1061,23 +1015,23 @@
      "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
-     "id": "5041467101",
-     "title": "Lead Game Designer",
-     "location": "Montreal",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041467101",
-     "remote": false,
-     "posted": "2026-11-23T11:01:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
      "id": "5041466101",
      "title": "Lead Game Designer",
      "location": "Toronto",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
      "remote": false,
      "posted": "2026-11-23T11:00:47-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "5041467101",
+     "title": "Lead Game Designer",
+     "location": "Montreal",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041467101",
+     "remote": false,
+     "posted": "2026-11-23T11:01:00-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1127,17 +1081,6 @@
      "firstSeen": "2026-11-11T23:27:57+00:00"
     },
     {
-     "id": "5027846101",
-     "title": "Senior Game Designer - Wordscapes - Peoplefun",
-     "location": "Dallas",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
-     "remote": false,
-     "posted": "2026-11-17T15:05:34-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-18T00:57:58+00:00"
-    },
-    {
      "id": "5040702101",
      "title": "Senior Game Designer - Wordscapes - Peoplefun",
      "location": "Remote USA",
@@ -1160,12 +1103,34 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
+     "id": "5027846101",
+     "title": "Senior Game Designer - Wordscapes - Peoplefun",
+     "location": "Dallas",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
+     "remote": false,
+     "posted": "2026-11-17T15:05:34-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-18T00:57:58+00:00"
+    },
+    {
      "id": "5031308101",
      "title": "Senior Game Economy Designer",
      "location": "Minsk",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
      "remote": false,
      "posted": "2026-11-09T12:49:14-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-09T19:51:24+00:00"
+    },
+    {
+     "id": "5028838101",
+     "title": "Senior Game Economy Designer",
+     "location": "Tbilisi",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5028838101",
+     "remote": false,
+     "posted": "2026-11-09T12:48:14-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
@@ -1182,15 +1147,15 @@
      "firstSeen": "2026-11-09T19:51:24+00:00"
     },
     {
-     "id": "5028838101",
-     "title": "Senior Game Economy Designer",
-     "location": "Tbilisi",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5028838101",
+     "id": "5041465101",
+     "title": "Sr. Game Economy Designer",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
      "remote": false,
-     "posted": "2026-11-09T12:48:14-05:00",
+     "posted": "2026-11-23T10:57:00-05:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-09T19:51:24+00:00"
+     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041463101",
@@ -1215,17 +1180,6 @@
      "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
-     "id": "5041465101",
-     "title": "Sr. Game Economy Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
-     "remote": false,
-     "posted": "2026-11-23T10:57:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
      "id": "5019451101",
      "title": "Ad Monetisation Analyst",
      "location": "Remote Europe",
@@ -1237,23 +1191,23 @@
      "firstSeen": "2026-10-30T18:46:33+00:00"
     },
     {
-     "id": "4988598101",
-     "title": "Data Analyst",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988598101",
-     "remote": false,
-     "posted": "2026-09-28T09:42:08-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4988635101",
      "title": "Data Analyst",
      "location": "Remote Europe",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988635101",
      "remote": true,
      "posted": "2026-09-28T09:54:30-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4988598101",
+     "title": "Data Analyst",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988598101",
+     "remote": false,
+     "posted": "2026-09-28T09:42:08-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1292,6 +1246,17 @@
      "firstSeen": "2026-11-04T12:58:37+00:00"
     },
     {
+     "id": "4939366101",
+     "title": "Product Director (Hybrid Casual)",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
+     "remote": false,
+     "posted": "2026-07-28T03:29:33-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
      "id": "5045066101",
      "title": "Product Director (Hybrid Casual)",
      "location": "Remote Europe",
@@ -1303,12 +1268,12 @@
      "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
-     "id": "4939366101",
-     "title": "Product Director (Hybrid Casual)",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
-     "remote": false,
-     "posted": "2026-07-28T03:29:33-04:00",
+     "id": "5045065101",
+     "title": "Product Director (Midcore Direction)",
+     "location": "Remote Europe",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045065101",
+     "remote": true,
+     "posted": "2026-11-23T12:18:14-05:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1323,17 +1288,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-11-18T13:55:13+00:00"
-    },
-    {
-     "id": "5045065101",
-     "title": "Product Director (Midcore Direction)",
-     "location": "Remote Europe",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045065101",
-     "remote": true,
-     "posted": "2026-11-23T12:18:14-05:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "4965757101",
@@ -2055,7 +2009,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 46,
+   "total": 45,
    "jobs": [
     {
      "id": "R028072",
@@ -2263,7 +2217,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 299,
+   "total": 298,
    "jobs": [
     {
      "id": "216318",
@@ -2684,17 +2638,6 @@
      "firstSeen": "2026-12-15T18:46:50+00:00"
     },
     {
-     "id": "216912",
-     "title": "Localization Tester II - French",
-     "location": "Madrid, Spain",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Localization-Tester-II-French/216912",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-15T18:46:50+00:00"
-    },
-    {
      "id": "216812",
      "title": "Total Rewards Administrator",
      "location": "Madrid, Spain",
@@ -2911,41 +2854,8 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 20,
+   "total": 17,
    "jobs": [
-    {
-     "id": "8200605",
-     "title": "Game Design Director (World of Warships, PC)",
-     "location": "Berlin",
-     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200605",
-     "remote": false,
-     "posted": "2026-09-15T04:11:10-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "8200609",
-     "title": "Game Design Director (World of Warships, PC)",
-     "location": "Nicosia",
-     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200609",
-     "remote": false,
-     "posted": "2026-09-15T03:52:01-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "8200604",
-     "title": "Game Design Director (World of Warships, PC)",
-     "location": "Belgrade",
-     "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8200604",
-     "remote": false,
-     "posted": "2026-09-14T11:07:15-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
     {
      "id": "8312615",
      "title": "Senior Encounter Designer (World of Tanks)",
@@ -3258,8 +3168,30 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 382,
+   "total": 379,
    "jobs": [
+    {
+     "id": "37860",
+     "title": "Game Designer (FPS)",
+     "location": "Yerevan, Yerevan, Armenia",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xwJ-game-designer-fps/",
+     "remote": false,
+     "posted": "2026-10-02T10:32:15+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "37861",
+     "title": "Game Designer (FPS)",
+     "location": "Belgrade, City of Belgrade, Serbia",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xwV-game-designer-fps/",
+     "remote": false,
+     "posted": "2026-10-02T10:32:17+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
     {
      "id": "37815",
      "title": "Game Designer (FPS)",
@@ -3283,23 +3215,12 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
-     "id": "37860",
-     "title": "Game Designer (FPS)",
-     "location": "Yerevan, Yerevan, Armenia",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xwJ-game-designer-fps/",
+     "id": "31365",
+     "title": "Level Designer",
+     "location": "Singapore, Singapore, Singapore",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
      "remote": false,
-     "posted": "2026-10-02T10:32:15+01:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "37861",
-     "title": "Game Designer (FPS)",
-     "location": "Belgrade, City of Belgrade, Serbia",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xwV-game-designer-fps/",
-     "remote": false,
-     "posted": "2026-10-02T10:32:17+01:00",
+     "posted": "2026-12-09T10:30:13+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -3344,17 +3265,6 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoe-level-designer/",
      "remote": false,
      "posted": "2026-09-17T10:32:08+01:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "31365",
-     "title": "Level Designer",
-     "location": "Singapore, Singapore, Singapore",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
-     "remote": false,
-     "posted": "2026-12-09T10:30:13+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -3566,18 +3476,6 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
-     "id": "38627",
-     "title": "Technical UX Designer - 6 Month Freelance/Fixed Term Contract, Electric Square",
-     "location": "Brighton, England, United Kingdom",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/jie-technical-ux-designer-6-month-freelancefixed-term-contract-electric-square/",
-     "remote": false,
-     "posted": "2026-12-09T10:32:10+00:00",
-     "freelance": true,
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-09T18:45:51+00:00"
-    },
-    {
      "id": "38563",
      "title": "Freelance Translators Onsite Temp project 2027- EN into ES/FR/DE/IT/NL/PL/RU",
      "location": "Barcelona, Catalonia, Spain",
@@ -3656,7 +3554,7 @@
    "logos": null,
    "status": "ok",
    "since": "2026-11-05T09:04:25+00:00",
-   "total": 11,
+   "total": 9,
    "jobs": [
     {
      "id": "648F4A33B9",
@@ -3665,17 +3563,6 @@
      "url": "https://apply.workable.com/j/648F4A33B9",
      "remote": true,
      "posted": "2026-10-06",
-     "design": true,
-     "local": true,
-     "firstSeen": "2026-11-05T09:04:25+00:00"
-    },
-    {
-     "id": "0853FED995",
-     "title": "Lead UI/UX Designer - Mobile Casual F2P Games",
-     "location": "Serbia, Romania, Turkey, Poland, Spain, Portugal",
-     "url": "https://apply.workable.com/j/0853FED995",
-     "remote": true,
-     "posted": "2026-09-08",
      "design": true,
      "local": true,
      "firstSeen": "2026-11-05T09:04:25+00:00"
@@ -4001,29 +3888,29 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 64,
+   "total": 62,
    "jobs": [
     {
-     "id": "744000163655760",
+     "id": "744000167641835",
      "title": "Cinematic Designer (contract)",
      "location": "Warsaw, Masovian Voivodeship, Poland",
-     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000163655760",
+     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000167641835",
      "remote": false,
-     "posted": "2026-11-25T11:00:09.719Z",
+     "posted": "2026-12-17T10:50:55.135Z",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-25T15:34:17+00:00"
+     "firstSeen": "2026-12-17T12:54:24+00:00"
     },
     {
-     "id": "744000167123310",
+     "id": "744000167640510",
      "title": "Senior Cinematic Designer",
      "location": "Boston, MA, United States",
-     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000167123310",
+     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000167640510",
      "remote": false,
-     "posted": "2026-12-15T10:27:57.685Z",
+     "posted": "2026-12-17T10:39:50.435Z",
      "design": true,
      "local": false,
-     "firstSeen": "2026-12-15T13:17:59+00:00"
+     "firstSeen": "2026-12-17T12:54:24+00:00"
     },
     {
      "id": "744000158050965",
@@ -4314,7 +4201,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 72,
+   "total": 73,
    "jobs": [
     {
      "id": "account-manager-italian-speaking-europe-53015-29516",
@@ -4603,7 +4490,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-11-17T19:32:37+00:00",
-   "total": 5,
+   "total": 6,
    "jobs": [
     {
      "id": "game-design-consultant-camera-controlled-fitness-games",
@@ -4673,6 +4560,19 @@
      "design": true,
      "local": true,
      "firstSeen": "2026-12-09T18:45:51+00:00"
+    },
+    {
+     "id": "game-uiux-artist-project-based-contract",
+     "title": "Game UI/UX Artist (Project-Based / Contract)",
+     "location": "Remote",
+     "url": "https://ingamejob.com/en/job/game-uiux-artist-project-based-contract",
+     "remote": true,
+     "posted": "2026-12-17",
+     "employer": "SayGames",
+     "employment": "Part time",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-17T12:54:24+00:00"
     }
    ]
   }
