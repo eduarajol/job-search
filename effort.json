@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:50:32Z",
+  "updated": "2026-12-17T18:57:24Z",
   "levels": {
     "bajo": "Reutilizas casi todo lo que tienes. Una hora o menos.",
     "medio": "Hay que adaptar CV y mensaje y preparar algo concreto. Media jornada.",
@@ -277,6 +277,14 @@
     "ingamejob:lead-game-designer-133": {
       "level": "alto",
       "note": "Lead con un equipo de game design a cargo. Pide 5+ años en F2P móvil, economía, monetización y LiveOps."
+    },
+    "ubisoft:744000167686504": {
+      "level": "medio",
+      "note": "Adaptar el CV de UX hacia UX in-game y jugar a Rainbow Six Siege para un análisis breve de HUD y onboarding."
+    },
+    "ingamejob:game-uiux-designer-20": {
+      "level": "alto",
+      "note": "Solo acepta candidatos de Ucrania. Valora además Unreal Engine 5 y UI visual de juego en el portfolio."
     }
   }
 }
