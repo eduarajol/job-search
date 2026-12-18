@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:34:48+00:00",
+ "updated": "2026-12-18T18:46:58+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 151,
+   "total": 153,
    "jobs": [
     {
      "id": "5388806008",
@@ -61,23 +61,23 @@
      "firstSeen": "2026-12-07T16:56:39+00:00"
     },
     {
-     "id": "5379017008",
-     "title": "Lead Systems Designer - Star Trek Fleet Command",
-     "location": "GB - London, United Kingdom",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5379017008?gh_jid=5379017008",
-     "remote": false,
-     "posted": "2026-08-13T06:52:46-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5388807008",
      "title": "Lead Systems Designer - Star Trek Fleet Command",
      "location": "IE - Dublin, Ireland",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
      "remote": false,
      "posted": "2026-08-13T06:54:47-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5379017008",
+     "title": "Lead Systems Designer - Star Trek Fleet Command",
+     "location": "GB - London, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5379017008?gh_jid=5379017008",
+     "remote": false,
+     "posted": "2026-08-13T06:52:46-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -116,23 +116,23 @@
      "firstSeen": "2026-11-14T01:28:21+00:00"
     },
     {
-     "id": "5501436008",
-     "title": "Principal UX Designer",
-     "location": "US - Culver City, California, United States; US - United States",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
-     "remote": false,
-     "posted": "2026-12-04T15:12:50-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
-    },
-    {
      "id": "5502933008",
      "title": "Principal UX Designer",
      "location": "CA - Canada",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
      "remote": false,
      "posted": "2026-12-04T15:12:51-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5501436008",
+     "title": "Principal UX Designer",
+     "location": "US - Culver City, California, United States; US - United States",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
+     "remote": false,
+     "posted": "2026-12-04T15:12:50-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -180,6 +180,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5515114008",
+     "title": "Accessibility Program Lead (F2P Mobile, Live Ops & Events)",
+     "location": "ES - Barcelona, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5515114008?gh_jid=5515114008",
+     "remote": false,
+     "posted": "2026-12-18T11:21:23-05:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-18T18:46:58+00:00"
     },
     {
      "id": "5222025008",
@@ -668,7 +679,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T20:11:37+00:00",
-   "total": 4,
+   "total": 3,
    "jobs": [
     {
      "id": "R028393",
@@ -845,7 +856,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 8,
+   "total": 7,
    "jobs": [
     {
      "id": "744000158059429",
@@ -879,17 +890,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-11-06T12:55:34+00:00"
-    },
-    {
-     "id": "744000163886979",
-     "title": "Data Scientist",
-     "location": "Barcelona, CT, Spain",
-     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000163886979",
-     "remote": false,
-     "posted": "2026-11-26T14:47:57.950Z",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-26T15:09:40+00:00"
     },
     {
      "id": "744000162340980",
@@ -961,6 +961,17 @@
      "firstSeen": "2026-11-23T15:56:05+00:00"
     },
     {
+     "id": "5043845101",
+     "title": "Game Designer / AI Game Prototyper",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043845101",
+     "remote": false,
+     "posted": "2026-11-23T04:37:54-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-01T18:47:21+00:00"
+    },
+    {
      "id": "5043846101",
      "title": "Game Designer / AI Game Prototyper",
      "location": "Tbilisi",
@@ -978,17 +989,6 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
      "remote": false,
      "posted": "2026-11-23T04:37:52-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-01T18:47:21+00:00"
-    },
-    {
-     "id": "5043845101",
-     "title": "Game Designer / AI Game Prototyper",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043845101",
-     "remote": false,
-     "posted": "2026-11-23T04:37:54-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
@@ -1148,6 +1148,17 @@
      "firstSeen": "2026-11-09T19:51:24+00:00"
     },
     {
+     "id": "5041463101",
+     "title": "Sr. Game Economy Designer",
+     "location": "Toronto",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041463101",
+     "remote": false,
+     "posted": "2026-11-23T10:56:57-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
      "id": "5041464101",
      "title": "Sr. Game Economy Designer",
      "location": "Montreal",
@@ -1165,17 +1176,6 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
      "remote": false,
      "posted": "2026-11-23T10:57:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
-     "id": "5041463101",
-     "title": "Sr. Game Economy Designer",
-     "location": "Toronto",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041463101",
-     "remote": false,
-     "posted": "2026-11-23T10:56:57-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1203,23 +1203,23 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "4988610101",
-     "title": "Fraud Analyst",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
-     "remote": false,
-     "posted": "2026-09-28T09:45:46-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4988636101",
      "title": "Fraud Analyst",
      "location": "Remote Europe",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988636101",
      "remote": true,
      "posted": "2026-09-28T09:54:28-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4988610101",
+     "title": "Fraud Analyst",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
+     "remote": false,
+     "posted": "2026-09-28T09:45:46-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1236,23 +1236,23 @@
      "firstSeen": "2026-11-04T12:58:37+00:00"
     },
     {
-     "id": "4939366101",
-     "title": "Product Director (Hybrid Casual)",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
-     "remote": false,
-     "posted": "2026-07-28T03:29:33-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
-    },
-    {
      "id": "5045066101",
      "title": "Product Director (Hybrid Casual)",
      "location": "Remote Europe",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045066101",
      "remote": true,
      "posted": "2026-11-23T12:19:13-05:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "4939366101",
+     "title": "Product Director (Hybrid Casual)",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
+     "remote": false,
+     "posted": "2026-07-28T03:29:33-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1326,7 +1326,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 99,
+   "total": 101,
    "jobs": [
     {
      "id": "d633533c-ac08-440e-a6b6-33351b3ad005",
@@ -2011,7 +2011,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 45,
+   "total": 48,
    "jobs": [
     {
      "id": "R028072",
@@ -2124,6 +2124,17 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
+     "id": "R028423",
+     "title": "Stage Beenox Été 2027 - Stagiaire en programmation UI",
+     "location": "Quebec, Quebec, Canada",
+     "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423",
+     "remote": false,
+     "posted": "2026-12-18T00:00:00.000+0000",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-18T18:46:58+00:00"
+    },
+    {
      "id": "R028393",
      "title": "Senior Director, People Consulting",
      "location": "London, London, United Kingdom; Barcelona, Spain; Stockholm, Stockholm County, Sweden",
@@ -2148,7 +2159,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T20:11:37+00:00",
-   "total": 49,
+   "total": 47,
    "jobs": [
     {
      "id": "R028379",
@@ -2219,7 +2230,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 294,
+   "total": 292,
    "jobs": [
     {
      "id": "216607",
@@ -2275,6 +2286,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "216974",
+     "title": "Concepteur.trice de jeu sénior.e / Senior Game Designer - EAX",
+     "location": "Montreal, Canada",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Senior-Game-Designer-EAX/216974",
+     "remote": false,
+     "posted": null,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-11T18:47:00+00:00"
     },
     {
      "id": "216616",
@@ -2341,17 +2363,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-11-11T12:42:11+00:00"
-    },
-    {
-     "id": "216492",
-     "title": "Experience Designer - Madden Core",
-     "location": "Orlando, United States of America",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Experience-Designer-I/216492",
-     "remote": false,
-     "posted": null,
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
      "id": "216314",
@@ -2597,7 +2608,7 @@
     },
     {
      "id": "216570",
-     "title": "UX Lead",
+     "title": "UX Lead (Apex Legends)",
      "location": "Los Angeles - Chatsworth, United States of America",
      "url": "https://jobs.ea.com/en_US/careers/JobDetail/UX-Lead/216570",
      "remote": false,
@@ -3661,7 +3672,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 62,
+   "total": 58,
    "jobs": [
     {
      "id": "744000167641835",
@@ -3728,17 +3739,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-12T02:32:08+00:00"
-    },
-    {
-     "id": "744000146661129",
-     "title": "UX Director",
-     "location": "Warsaw, Masovian Voivodeship, Poland",
-     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000146661129",
-     "remote": false,
-     "posted": "2026-09-01T09:09:34.429Z",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-29T14:16:28+00:00"
     }
    ]
   },
@@ -3752,7 +3752,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 177,
+   "total": 175,
    "jobs": [
     {
      "id": "6098184004",
@@ -3823,7 +3823,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 59,
+   "total": 58,
    "jobs": [
     {
      "id": "4426184009",
@@ -4324,7 +4324,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-designer-20",
      "remote": true,
-     "posted": "2026-12-18",
+     "posted": "2026-12-17",
      "employer": "Farom Studio",
      "level": "Junior",
      "employment": "Full time",
@@ -4338,7 +4338,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/lead-game-designer-133",
      "remote": true,
-     "posted": "2026-12-15",
+     "posted": "2026-12-14",
      "employer": "Junkineering",
      "employment": "Full time",
      "design": true,
@@ -4365,7 +4365,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-artist-project-based-contract",
      "remote": true,
-     "posted": "2026-12-18",
+     "posted": "2026-12-17",
      "employer": "SayGames",
      "employment": "Part time",
      "design": false,
