@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:47:11+00:00",
+ "updated": "2026-12-19T11:55:48+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1715,198 +1715,9 @@
    "domain": "productmadness.com",
    "careers": "https://careers.aristocrat.com/en/",
    "logos": [],
-   "status": "ok",
-   "since": "2026-10-29T00:15:52+00:00",
-   "total": 40,
-   "jobs": [
-    {
-     "id": "R0023071",
-     "title": "AI Engineer",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/ML-Engineer_R0023071",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-03T18:47:27+00:00"
-    },
-    {
-     "id": "R0019205-1",
-     "title": "Animator",
-     "location": "Spain (Barcelona)",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/UI-Animator_R0019205-1",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-29T00:15:52+00:00"
-    },
-    {
-     "id": "R0023293-1",
-     "title": "Associate Technical Product Owner",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Associate-Technical-Product-Owner_R0023293-1",
-     "remote": false,
-     "posted": "2026-12-08",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-13T18:46:57+00:00"
-    },
-    {
-     "id": "R0023128-1",
-     "title": "Data Scientist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Data-Scientist_R0023128-1",
-     "remote": false,
-     "posted": "2026-12-04",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-06T12:55:34+00:00"
-    },
-    {
-     "id": "R0023496",
-     "title": "GameOps Intern (3-Month Internship)",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/GameOps-Intern--3-Month-Internship-_R0023496",
-     "remote": false,
-     "posted": "2026-12-04",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-04T14:43:12+00:00"
-    },
-    {
-     "id": "R0022972",
-     "title": "Growth Data Scientist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Growth-Data-Scientist_R0022972",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-06T12:55:34+00:00"
-    },
-    {
-     "id": "R0023150-1",
-     "title": "Junior Game Economy Manager",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Junior-Game-Economy-Manager_R0023150-1",
-     "remote": false,
-     "posted": "2026-11-25",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-24T15:51:12+00:00"
-    },
-    {
-     "id": "R0023038",
-     "title": "Junior Product Analyst",
-     "location": "Spain (Barcelona)",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/Associate-Product-Analyst_R0023038",
-     "remote": false,
-     "posted": "2026-12-16",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-05T15:55:11+00:00"
-    },
-    {
-     "id": "R0022488",
-     "title": "MLOps Engineer",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/ML-Engineer_R0022488",
-     "remote": false,
-     "posted": "2026-12-02",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-29T00:15:52+00:00"
-    },
-    {
-     "id": "R0023079",
-     "title": "Principal Tech Artist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Principal-Tech-Artist_R0023079",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-10T22:22:18+00:00"
-    },
-    {
-     "id": "R0023103-1",
-     "title": "Product Manager",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Product-Manager_R0023103-1",
-     "remote": false,
-     "posted": "2026-12-08",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-13T18:46:57+00:00"
-    },
-    {
-     "id": "R0023070",
-     "title": "Senior AI Engineer",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-ML-Engineer_R0023070",
-     "remote": false,
-     "posted": "2026-11-20",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-03T18:47:27+00:00"
-    },
-    {
-     "id": "R0022377",
-     "title": "Senior Associate Game Ops Manager",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Associate-Game-Ops-Manager_R0022377",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-29T00:15:52+00:00"
-    },
-    {
-     "id": "R0023068",
-     "title": "Senior Data Scientist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Data-Scientist_R0023068",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-06T12:55:34+00:00"
-    },
-    {
-     "id": "R0023296-1",
-     "title": "Senior Game BI Specialist",
-     "location": "Spain (Barcelona)",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/Senior-Game-BI-Specialist_R0023296-1",
-     "remote": false,
-     "posted": "2026-12-12",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-13T18:46:57+00:00"
-    },
-    {
-     "id": "R0023047",
-     "title": "Senior Games Producer",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Games-Producer_R0023047",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-05T15:55:11+00:00"
-    },
-    {
-     "id": "R0022927",
-     "title": "Stochastic Modelling Specialist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Stochastic-Modelling-Specialist_R0022927",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-17T18:46:29+00:00"
-    }
-   ]
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "jobs": null
   },
   {
    "id": "bandainamco",
@@ -2337,7 +2148,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T20:11:37+00:00",
-   "total": 47,
+   "total": 46,
    "jobs": [
     {
      "id": "R028379",
@@ -2408,7 +2219,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 292,
+   "total": 291,
    "jobs": [
     {
      "id": "216607",
@@ -3348,7 +3159,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 137,
+   "total": 387,
    "jobs": [
     {
      "id": "37815",
@@ -3390,6 +3201,17 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xwV-game-designer-fps/",
      "remote": false,
      "posted": "2026-10-02T10:32:17+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "31365",
+     "title": "Level Designer",
+     "location": "Singapore, Singapore, Singapore",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AxZ-level-designer/",
+     "remote": false,
+     "posted": "2026-12-19T10:30:13+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -3439,12 +3261,152 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
+     "id": "35297",
+     "title": "Product Designer (UI/UX)",
+     "location": "Pune, Maharashtra, India",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xFX-product-designer-uiux/",
+     "remote": false,
+     "posted": "2026-12-19T10:30:32+00:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "38386",
+     "title": "Senior Boss Designer - Freelance Talent Pool (2027 Opportunities",
+     "location": "United Kingdom",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/x4A-senior-boss-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:44+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-25T15:34:17+00:00"
+    },
+    {
+     "id": "38454",
+     "title": "Senior Boss Designer - Freelance Talent Pool (2027 Opportunities)",
+     "location": "United States",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/jYD-senior-boss-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:49+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-27T15:01:50+00:00"
+    },
+    {
+     "id": "38151",
+     "title": "Senior Designer",
+     "location": "Pasig, National Capital Region, 1780, Philippines",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xE7-senior-designer/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:28+00:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
      "id": "37715",
      "title": "Senior Game Designer | Concepteur(-trice) de jeux senior",
      "location": "Vancouver, British Columbia, Canada",
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoX-senior-game-designer-concepteur-trice-de-jeux-senior/",
      "remote": false,
      "posted": "2026-09-18T10:32:07+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "38384",
+     "title": "Senior Level Designer - Freelance Talent Pool (2027 Opportunities",
+     "location": "United Kingdom",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/x4W-senior-level-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:43+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-25T15:34:17+00:00"
+    },
+    {
+     "id": "38455",
+     "title": "Senior Level Designer - Freelance Talent Pool (2027 Opportunities)",
+     "location": "United States",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/jYC-senior-level-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:50+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-27T15:01:50+00:00"
+    },
+    {
+     "id": "32487",
+     "title": "Senior Product Designer",
+     "location": "Pune, Maharashtra, India",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/Ad4-senior-product-designer/",
+     "remote": false,
+     "posted": "2026-12-19T10:30:14+00:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "38387",
+     "title": "Senior Systems Designer - Freelance Talent Pool (2027 Opportunities",
+     "location": "United Kingdom",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/x4x-senior-systems-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:44+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-25T15:34:17+00:00"
+    },
+    {
+     "id": "38457",
+     "title": "Senior Systems Designer - Freelance Talent Pool (2027 Opportunities)",
+     "location": "United States",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/jY9-senior-systems-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:50+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-27T15:01:50+00:00"
+    },
+    {
+     "id": "38388",
+     "title": "Senior Technical Designer - Freelance Talent Pool (2027 Opportunities",
+     "location": "United Kingdom",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/x4j-senior-technical-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:44+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-25T15:34:17+00:00"
+    },
+    {
+     "id": "38458",
+     "title": "Senior Technical Designer - Freelance Talent Pool (2027 Opportunities)",
+     "location": "United States",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/jYr-senior-technical-designer-freelance-talent-pool-2027-opportunities/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:51+00:00",
+     "freelance": true,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-27T15:01:50+00:00"
+    },
+    {
+     "id": "32488",
+     "title": "Senior UX Researcher",
+     "location": "Pune, Maharashtra, India",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/AnY-senior-ux-researcher/",
+     "remote": false,
+     "posted": "2026-12-19T10:30:15+00:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -3503,6 +3465,73 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "38563",
+     "title": "Freelance Translators Onsite Temp project 2027- EN into ES/FR/DE/IT/NL/PL/RU",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/je4-freelance-translators-onsite-temp-project-2027-en-into-esfrdeitnlplru/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:55+00:00",
+     "freelance": true,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-05T14:19:02+00:00"
+    },
+    {
+     "id": "38343",
+     "title": "In-house Dutch Video Games Linguist",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRd-in-house-dutch-video-games-linguist/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:39+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-18T13:55:13+00:00"
+    },
+    {
+     "id": "24163",
+     "title": "In-house French Video Games Linguist",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/W91-in-house-french-video-games-linguist/",
+     "remote": false,
+     "posted": "2026-12-19T10:30:10+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-29T14:13:04+00:00"
+    },
+    {
+     "id": "24743",
+     "title": "In-house German Video Games Linguist",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/Wd2-in-house-german-video-games-linguist/",
+     "remote": false,
+     "posted": "2026-12-19T10:30:11+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "38341",
+     "title": "In-house Russian Video Games Linguist",
+     "location": "Barcelona, Catalonia, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xRg-in-house-russian-video-games-linguist/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:38+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-18T13:55:13+00:00"
+    },
+    {
+     "id": "38285",
+     "title": "Technical Artist - 12 Month Contract (Madrid, Spain)",
+     "location": "Madrid, Community of Madrid, Spain",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xSv-technical-artist-12-month-contract-madrid-spain/",
+     "remote": false,
+     "posted": "2026-12-19T10:31:35+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-12T13:44:56+00:00"
     }
    ]
   },
