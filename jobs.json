@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:56:19+00:00",
+ "updated": "2026-12-21T18:46:57+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 155,
+   "total": 158,
    "jobs": [
     {
      "id": "5388806008",
@@ -61,23 +61,23 @@
      "firstSeen": "2026-12-07T16:56:39+00:00"
     },
     {
-     "id": "5379017008",
-     "title": "Lead Systems Designer - Star Trek Fleet Command",
-     "location": "GB - London, United Kingdom",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5379017008?gh_jid=5379017008",
-     "remote": false,
-     "posted": "2026-08-13T06:52:46-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5388807008",
      "title": "Lead Systems Designer - Star Trek Fleet Command",
      "location": "IE - Dublin, Ireland",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
      "remote": false,
      "posted": "2026-08-13T06:54:47-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5379017008",
+     "title": "Lead Systems Designer - Star Trek Fleet Command",
+     "location": "GB - London, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5379017008?gh_jid=5379017008",
+     "remote": false,
+     "posted": "2026-08-13T06:52:46-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -105,23 +105,23 @@
      "firstSeen": "2026-12-04T23:55:34+00:00"
     },
     {
-     "id": "5502933008",
-     "title": "Principal UX Designer",
-     "location": "CA - Canada",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
-     "remote": false,
-     "posted": "2026-12-04T15:12:51-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
-    },
-    {
      "id": "5501436008",
      "title": "Principal UX Designer",
      "location": "US - Culver City, California, United States; US - United States",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
      "remote": false,
      "posted": "2026-12-04T15:12:50-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5502933008",
+     "title": "Principal UX Designer",
+     "location": "CA - Canada",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5502933008?gh_jid=5502933008",
+     "remote": false,
+     "posted": "2026-12-04T15:12:51-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -182,23 +182,23 @@
      "firstSeen": "2026-12-18T18:46:58+00:00"
     },
     {
-     "id": "5222025008",
-     "title": "Analytics Engineer",
-     "location": "ES - Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5222025008?gh_jid=5222025008",
-     "remote": false,
-     "posted": "2026-05-19T11:02:29-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "4626426008",
      "title": "Analytics Engineer",
      "location": "ES - Barcelona, Spain",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/4626426008?gh_jid=4626426008",
      "remote": false,
      "posted": "2025-04-10T11:59:49-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5222025008",
+     "title": "Analytics Engineer",
+     "location": "ES - Barcelona, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5222025008?gh_jid=5222025008",
+     "remote": false,
+     "posted": "2026-05-19T11:02:29-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -463,6 +463,17 @@
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5368795008?gh_jid=5368795008",
      "remote": false,
      "posted": "2026-07-27T09:53:02-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5455004008",
+     "title": "Senior Game Software Engineer — MONOPOLY GO!",
+     "location": "ES - Barcelona, Spain; ES - Seville, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5455004008?gh_jid=5455004008",
+     "remote": false,
+     "posted": "2026-10-19T14:10:10-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -1453,7 +1464,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 32,
+   "total": 31,
    "jobs": [
     {
      "id": "6270839004",
@@ -2148,7 +2159,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T20:11:37+00:00",
-   "total": 45,
+   "total": 44,
    "jobs": [
     {
      "id": "R028379",
@@ -2219,7 +2230,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 292,
+   "total": 289,
    "jobs": [
     {
      "id": "216607",
@@ -2541,6 +2552,17 @@
      "firstSeen": "2026-12-16T01:07:30+00:00"
     },
     {
+     "id": "217013",
+     "title": "Senior Technical Designer",
+     "location": "Vancouver - Broadway, Canada",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Designer/217013",
+     "remote": false,
+     "posted": null,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-21T18:46:57+00:00"
+    },
+    {
      "id": "216580",
      "title": "Sr. Competitive Systems Designer (Apex Legends)",
      "location": "Los Angeles - Chatsworth, United States of America",
@@ -2550,17 +2572,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-30T18:46:33+00:00"
-    },
-    {
-     "id": "216332",
-     "title": "Technical Designer",
-     "location": "Vancouver, Canada",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Designer-12-mo-TFT/216332",
-     "remote": false,
-     "posted": null,
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
      "id": "216565",
@@ -3722,7 +3733,7 @@
    "logos": null,
    "status": "ok",
    "since": "2026-11-05T09:54:19+00:00",
-   "total": 13,
+   "total": 15,
    "jobs": [
     {
      "id": "9c7aa759-0be3-4944-83e9-5dcd1ddb98e2",
@@ -3745,6 +3756,17 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-11-05T09:56:37+00:00"
+    },
+    {
+     "id": "1bce8e6a-5f1c-4635-8cb0-9a10c69d8ea2",
+     "title": "Business Development Manager - AdTech",
+     "location": "Remote",
+     "url": "https://careers.yodo1.com/jobs/8920027-business-development-manager-adtech",
+     "remote": true,
+     "posted": "2026-12-21T12:24:25+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-21T18:46:57+00:00"
     },
     {
      "id": "b660edde-21fd-49c1-95ed-b841bc29bcb6",
@@ -3835,6 +3857,17 @@
      "firstSeen": "2026-12-08T16:40:05+00:00"
     },
     {
+     "id": "f9353ed0-d5b7-435a-bea8-2d035cc493d8",
+     "title": "Product Manager - AdTech",
+     "location": "Remote",
+     "url": "https://careers.yodo1.com/jobs/8776709-product-manager-adtech",
+     "remote": true,
+     "posted": "2026-11-20T15:27:40+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-21T18:46:57+00:00"
+    },
+    {
      "id": "e3836683-6e04-4f6f-a340-81f72b1ce1b5",
      "title": "Project Operations Manager - China",
      "location": "Remote",
@@ -3868,7 +3901,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 56,
+   "total": 57,
    "jobs": [
     {
      "id": "744000167641835",
@@ -3935,6 +3968,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-19T00:35:59+00:00"
+    },
+    {
+     "id": "744000168236629",
+     "title": "Senior Narrative Designer",
+     "location": "Warsaw, Masovian Voivodeship, Poland",
+     "url": "https://jobs.smartrecruiters.com/cdprojektred/744000168236629",
+     "remote": false,
+     "posted": "2026-12-21T13:54:41.854Z",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-21T18:46:57+00:00"
     }
    ]
   },
@@ -3948,7 +3992,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 174,
+   "total": 172,
    "jobs": [
     {
      "id": "6098184004",
@@ -3962,6 +4006,17 @@
      "firstSeen": "2026-10-29T14:16:28+00:00"
     },
     {
+     "id": "6291146004",
+     "title": "Level Designer",
+     "location": "Netherlands, Utrecht",
+     "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6291146004",
+     "remote": false,
+     "posted": "2026-12-21T08:22:55-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-21T18:46:57+00:00"
+    },
+    {
      "id": "6237080004",
      "title": "Senior 3D Designer",
      "location": "Malaysia, Petaling Jaya",
@@ -3971,6 +4026,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-29T14:16:28+00:00"
+    },
+    {
+     "id": "6291148004",
+     "title": "Senior Level Designer",
+     "location": "Netherlands, Utrecht",
+     "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6291148004",
+     "remote": false,
+     "posted": "2026-12-21T08:19:31-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-21T18:46:57+00:00"
     },
     {
      "id": "6277058004",
@@ -4170,7 +4236,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 77,
+   "total": 79,
    "jobs": [
     {
      "id": "account-manager-italian-speaking-europe-53015-29516",
@@ -4393,6 +4459,17 @@
      "firstSeen": "2026-10-29T14:16:28+00:00"
     },
     {
+     "id": "senior-customer-operations-specialist-remote-other-europe-54388-29546",
+     "title": "Senior Customer Operations Specialist",
+     "location": "Remote, Europe, Remote, Other",
+     "url": "https://www.pentasia.com/careers/senior-customer-operations-specialist-remote-other-europe-54388-29546",
+     "remote": true,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-21T18:46:57+00:00"
+    },
+    {
      "id": "senior-game-producer-europe-53014-29514",
      "title": "Senior Game Producer",
      "location": "Remote, Europe",
@@ -4498,7 +4575,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-designer-20",
      "remote": true,
-     "posted": "2026-12-18",
+     "posted": "2026-12-17",
      "employer": "Farom Studio",
      "level": "Junior",
      "employment": "Full time",
@@ -4512,7 +4589,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/lead-game-designer-133",
      "remote": true,
-     "posted": "2026-12-15",
+     "posted": "2026-12-14",
      "employer": "Junkineering",
      "employment": "Full time",
      "design": true,
