@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:39:48+00:00",
+ "updated": "2026-12-22T18:47:14+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1359,7 +1359,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 99,
+   "total": 98,
    "jobs": [
     {
      "id": "d633533c-ac08-440e-a6b6-33351b3ad005",
@@ -1446,17 +1446,6 @@
      "url": "https://jobs.ashbyhq.com/voodoo/6e97f81e-241a-4058-bff4-de43f5b2d37a",
      "remote": true,
      "posted": "2026-11-27T06:54:16.745+00:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-27T15:01:50+00:00"
-    },
-    {
-     "id": "aa74cac7-accb-4654-a96f-d14008a0a33c",
-     "title": "Senior Game Developer - Paper.io2",
-     "location": "Barcelona; Madrid; Warsaw; Tallinn; Karkiv; Malta; Helsinki; Stockholm; Istanbul; Lisboa; Berlin; Tbilisi; Amsterdam; Milan; Krakow; Bucharest; London; Kiev; Remote",
-     "url": "https://jobs.ashbyhq.com/voodoo/aa74cac7-accb-4654-a96f-d14008a0a33c",
-     "remote": true,
-     "posted": "2026-11-27T06:54:34.306+00:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-11-27T15:01:50+00:00"
@@ -1734,9 +1723,10 @@
    "logos": [
     "https://upload.wikimedia.org/wikipedia/commons/1/18/ZeptoLab.svg"
    ],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-28T17:44:43+00:00",
+   "total": 1,
+   "jobs": []
   },
   {
    "id": "productmadness",
@@ -2250,7 +2240,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 288,
+   "total": 287,
    "jobs": [
     {
      "id": "216607",
@@ -2647,6 +2637,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "216966",
+     "title": "Development Director - IT Project Manager (Game Developer Experience Engineering)",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Development-Director-IT-Project-Manager-Game-Developer-Experience-Engineering/216966",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-22T18:47:14+00:00"
     },
     {
      "id": "216913",
@@ -3497,9 +3498,44 @@
    "domain": "userwise.io",
    "careers": "https://userwise.io/career/",
    "logos": null,
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-11-05T09:04:25+00:00",
+   "total": 7,
+   "jobs": [
+    {
+     "id": "648F4A33B9",
+     "title": "Game Designer - Product Builder (AI Games)",
+     "location": "Serbia, Romania, Turkey, Poland, Spain, Portugal",
+     "url": "https://apply.workable.com/j/648F4A33B9",
+     "remote": true,
+     "posted": "2026-10-06",
+     "design": true,
+     "local": true,
+     "firstSeen": "2026-11-05T09:04:25+00:00"
+    },
+    {
+     "id": "B371023F92",
+     "title": "Live-Ops Game Designer - Mobile F2P",
+     "location": "Serbia, Romania, Turkey, Poland",
+     "url": "https://apply.workable.com/j/B371023F92",
+     "remote": true,
+     "posted": "2026-02-20",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-05T09:04:25+00:00"
+    },
+    {
+     "id": "67809064CE",
+     "title": "Principal Server Engineer",
+     "location": "Serbia, Romania, Hungary, Turkey, Spain",
+     "url": "https://apply.workable.com/j/67809064CE",
+     "remote": true,
+     "posted": "2026-09-21",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-05T09:07:35+00:00"
+    }
+   ]
   },
   {
    "id": "jamcity",
@@ -3641,19 +3677,8 @@
    "logos": null,
    "status": "ok",
    "since": "2026-11-05T09:54:19+00:00",
-   "total": 15,
+   "total": 11,
    "jobs": [
-    {
-     "id": "9c7aa759-0be3-4944-83e9-5dcd1ddb98e2",
-     "title": "Art Manager (Creative Services)",
-     "location": "Remote",
-     "url": "https://careers.yodo1.com/jobs/8799614-art-manager-creative-services",
-     "remote": true,
-     "posted": "2026-11-26T11:06:40+00:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-26T15:09:40+00:00"
-    },
     {
      "id": "82ed9f71-1e9e-4b7a-a9cf-a2cd0d9e2fcf",
      "title": "Business Development & Sales Manager: IP Licensing, China Market",
@@ -3721,17 +3746,6 @@
      "firstSeen": "2026-11-13T13:04:32+00:00"
     },
     {
-     "id": "4544824a-ed8f-41fa-bfcb-55069ba35e38",
-     "title": "Influencer & Media Manager",
-     "location": "Remote",
-     "url": "https://careers.yodo1.com/jobs/8767128-influencer-media-manager",
-     "remote": true,
-     "posted": "2026-11-19T12:29:11+00:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-19T14:24:17+00:00"
-    },
-    {
      "id": "a70a62c8-acd2-40be-b51c-3e54154409b5",
      "title": "Live Operations Manager",
      "location": "Remote",
@@ -3754,17 +3768,6 @@
      "firstSeen": "2026-11-05T09:56:37+00:00"
     },
     {
-     "id": "77eb28a7-8d6e-4172-9c58-42c082962d31",
-     "title": "Producer – Indie PC & Console",
-     "location": "Remote",
-     "url": "https://careers.yodo1.com/jobs/8851731-producer-indie-pc-console",
-     "remote": true,
-     "posted": "2026-12-07T17:53:39+00:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-08T16:40:05+00:00"
-    },
-    {
      "id": "f9353ed0-d5b7-435a-bea8-2d035cc493d8",
      "title": "Product Manager - AdTech",
      "location": "Remote",
@@ -3785,17 +3788,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-11-05T15:55:11+00:00"
-    },
-    {
-     "id": "6262312c-cc33-44fb-9161-1be8f35cd742",
-     "title": "Senior Game Scout",
-     "location": "Remote",
-     "url": "https://careers.yodo1.com/jobs/8717626-senior-game-scout",
-     "remote": true,
-     "posted": "2026-11-12T15:38:31+00:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-12T18:46:54+00:00"
     }
    ]
   },
@@ -3900,7 +3892,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 171,
+   "total": 170,
    "jobs": [
     {
      "id": "6098184004",
@@ -4144,7 +4136,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 85,
+   "total": 87,
    "jobs": [
     {
      "id": "account-manager-italian-speaking-europe-53015-29516",
@@ -4494,7 +4486,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-designer-20",
      "remote": true,
-     "posted": "2026-12-18",
+     "posted": "2026-12-17",
      "employer": "Farom Studio",
      "level": "Junior",
      "employment": "Full time",
