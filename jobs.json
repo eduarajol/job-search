@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:47:04+00:00",
+ "updated": "2026-12-23T12:16:00+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 158,
+   "total": 157,
    "jobs": [
     {
      "id": "5388806008",
@@ -83,23 +83,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5500836008",
-     "title": "Lead UI Designer",
-     "location": "US - Culver City, California, United States; US - United States",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
-     "remote": false,
-     "posted": "2026-12-04T15:07:29-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-04T23:55:34+00:00"
-    },
-    {
      "id": "5502926008",
      "title": "Lead UI Designer",
      "location": "CA - Canada",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5502926008?gh_jid=5502926008",
      "remote": false,
      "posted": "2026-12-04T15:07:30-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-04T23:55:34+00:00"
+    },
+    {
+     "id": "5500836008",
+     "title": "Lead UI Designer",
+     "location": "US - Culver City, California, United States; US - United States",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
+     "remote": false,
+     "posted": "2026-12-04T15:07:29-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-04T23:55:34+00:00"
@@ -501,23 +501,23 @@
      "firstSeen": "2026-10-28T17:44:43+00:00"
     },
     {
-     "id": "5434025008",
-     "title": "Senior Identity Security Engineer",
-     "location": "ES - Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5434025008?gh_jid=5434025008",
-     "remote": false,
-     "posted": "2026-10-07T23:09:04-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5420171008",
      "title": "Senior Identity Security Engineer",
      "location": "ES - Spain",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5420171008?gh_jid=5420171008",
      "remote": false,
      "posted": "2026-09-21T14:00:34-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5434025008",
+     "title": "Senior Identity Security Engineer",
+     "location": "ES - Barcelona, Spain",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5434025008?gh_jid=5434025008",
+     "remote": false,
+     "posted": "2026-10-07T23:09:04-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -609,17 +609,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-11-03T11:24:28+00:00"
-    },
-    {
-     "id": "5474508008",
-     "title": "Senior Support Specialist",
-     "location": "ES - Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5474508008?gh_jid=5474508008",
-     "remote": false,
-     "posted": "2026-11-20T17:58:00-05:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-20T23:59:09+00:00"
     },
     {
      "id": "5477868008",
@@ -741,7 +730,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 7,
+   "total": 6,
    "jobs": [
     {
      "id": "6270180004",
@@ -797,17 +786,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "6273382004",
-     "title": "Senior VFX Artist",
-     "location": "Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/spcareers/jobs/6273382004",
-     "remote": false,
-     "posted": "2026-11-30T08:52:57-05:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-30T16:52:30+00:00"
     },
     {
      "id": "6237345004",
@@ -1005,23 +983,23 @@
      "firstSeen": "2026-12-01T18:47:21+00:00"
     },
     {
-     "id": "5043844101",
-     "title": "Game Designer / AI Game Prototyper",
-     "location": "Warsaw",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
-     "remote": false,
-     "posted": "2026-11-23T04:37:52-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-12-01T18:47:21+00:00"
-    },
-    {
      "id": "5043845101",
      "title": "Game Designer / AI Game Prototyper",
      "location": "Minsk",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043845101",
      "remote": false,
      "posted": "2026-11-23T04:37:54-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-01T18:47:21+00:00"
+    },
+    {
+     "id": "5043844101",
+     "title": "Game Designer / AI Game Prototyper",
+     "location": "Warsaw",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
+     "remote": false,
+     "posted": "2026-11-23T04:37:52-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-12-01T18:47:21+00:00"
@@ -1038,12 +1016,12 @@
      "firstSeen": "2026-12-10T18:45:40+00:00"
     },
     {
-     "id": "5041466101",
+     "id": "5041468101",
      "title": "Lead Game Designer",
-     "location": "Toronto",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
      "remote": false,
-     "posted": "2026-11-23T11:00:47-05:00",
+     "posted": "2026-11-23T11:01:12-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1060,12 +1038,12 @@
      "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
-     "id": "5041468101",
+     "id": "5041466101",
      "title": "Lead Game Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
+     "location": "Toronto",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041466101",
      "remote": false,
-     "posted": "2026-11-23T11:01:12-05:00",
+     "posted": "2026-11-23T11:00:47-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1104,17 +1082,6 @@
      "firstSeen": "2026-12-22T12:39:48+00:00"
     },
     {
-     "id": "5031331101",
-     "title": "Senior Game Content Designer (AI-Assisted)",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031331101",
-     "remote": false,
-     "posted": "2026-11-11T11:22:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-11T23:27:57+00:00"
-    },
-    {
      "id": "5033993101",
      "title": "Senior Game Content Designer (AI-Assisted)",
      "location": "Tbilisi",
@@ -1126,15 +1093,15 @@
      "firstSeen": "2026-11-11T23:27:57+00:00"
     },
     {
-     "id": "5027846101",
-     "title": "Senior Game Designer - Wordscapes - Peoplefun",
-     "location": "Dallas",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
+     "id": "5031331101",
+     "title": "Senior Game Content Designer (AI-Assisted)",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031331101",
      "remote": false,
-     "posted": "2026-11-17T15:05:34-05:00",
+     "posted": "2026-11-11T11:22:00-05:00",
      "design": true,
      "local": false,
-     "firstSeen": "2026-11-18T00:57:58+00:00"
+     "firstSeen": "2026-11-11T23:27:57+00:00"
     },
     {
      "id": "5027862101",
@@ -1159,12 +1126,23 @@
      "firstSeen": "2026-11-18T00:57:58+00:00"
     },
     {
-     "id": "5031308101",
-     "title": "Senior Game Economy Designer",
-     "location": "Minsk",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
+     "id": "5027846101",
+     "title": "Senior Game Designer - Wordscapes - Peoplefun",
+     "location": "Dallas",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
      "remote": false,
-     "posted": "2026-11-09T12:49:14-05:00",
+     "posted": "2026-11-17T15:05:34-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-18T00:57:58+00:00"
+    },
+    {
+     "id": "5031309101",
+     "title": "Senior Game Economy Designer",
+     "location": "Warsaw",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031309101",
+     "remote": false,
+     "posted": "2026-11-09T12:50:56-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
@@ -1181,26 +1159,15 @@
      "firstSeen": "2026-11-09T19:51:24+00:00"
     },
     {
-     "id": "5031309101",
+     "id": "5031308101",
      "title": "Senior Game Economy Designer",
-     "location": "Warsaw",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031309101",
+     "location": "Minsk",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
      "remote": false,
-     "posted": "2026-11-09T12:50:56-05:00",
+     "posted": "2026-11-09T12:49:14-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-09T19:51:24+00:00"
-    },
-    {
-     "id": "5041465101",
-     "title": "Sr. Game Economy Designer",
-     "location": "Canada",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
-     "remote": false,
-     "posted": "2026-11-23T10:57:00-05:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-23T21:28:20+00:00"
     },
     {
      "id": "5041464101",
@@ -1209,6 +1176,17 @@
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041464101",
      "remote": false,
      "posted": "2026-11-23T10:56:59-05:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-11-23T21:28:20+00:00"
+    },
+    {
+     "id": "5041465101",
+     "title": "Sr. Game Economy Designer",
+     "location": "Canada",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
+     "remote": false,
+     "posted": "2026-11-23T10:57:00-05:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-11-23T21:28:20+00:00"
@@ -1247,23 +1225,23 @@
      "firstSeen": "2026-10-28T17:49:21+00:00"
     },
     {
-     "id": "4988610101",
-     "title": "Fraud Analyst",
-     "location": "Barcelona",
-     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
-     "remote": false,
-     "posted": "2026-09-28T09:45:46-04:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-28T17:49:21+00:00"
-    },
-    {
      "id": "4988636101",
      "title": "Fraud Analyst",
      "location": "Remote Europe",
      "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988636101",
      "remote": true,
      "posted": "2026-09-28T09:54:28-04:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T17:49:21+00:00"
+    },
+    {
+     "id": "4988610101",
+     "title": "Fraud Analyst",
+     "location": "Barcelona",
+     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988610101",
+     "remote": false,
+     "posted": "2026-09-28T09:45:46-04:00",
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:49:21+00:00"
@@ -1370,29 +1348,18 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 98,
+   "total": 96,
    "jobs": [
     {
-     "id": "d633533c-ac08-440e-a6b6-33351b3ad005",
-     "title": "Game Designer (Multiplayer Gameplay Modes) - Paper.io 2",
+     "id": "d0da8c05-1d29-4fe4-a813-7ed3f0c47b0e",
+     "title": "Senior Level Designer (Multiplayer Modes) - Paper.io 2",
      "location": "Paris; Madrid; Warsaw; Prague; Tallinn; Karkiv; Malta; Budapest; Helsinki; Stockholm; Yerevan; Zagreb; Lisboa; Berlin; Chişinău; Skopje; Tbilisi; Vilnius; Milan; Krakow; Bucharest; London; Barcelona; Riga; Remote",
-     "url": "https://jobs.ashbyhq.com/voodoo/d633533c-ac08-440e-a6b6-33351b3ad005",
+     "url": "https://jobs.ashbyhq.com/voodoo/d0da8c05-1d29-4fe4-a813-7ed3f0c47b0e",
      "remote": true,
-     "posted": "2026-11-02T09:25:16.455+00:00",
+     "posted": "2026-12-23T09:09:24.494+00:00",
      "design": true,
      "local": true,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "0aaf28df-8ff3-484c-98cd-cd1fdf001ce6",
-     "title": "Game Designer (Multiplayer Gameplay Modes) - Paper.io 2",
-     "location": "Istanbul",
-     "url": "https://jobs.ashbyhq.com/voodoo/0aaf28df-8ff3-484c-98cd-cd1fdf001ce6",
-     "remote": false,
-     "posted": "2026-11-25T08:50:35.767+00:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-11-25T15:34:17+00:00"
+     "firstSeen": "2026-12-23T12:16:00+00:00"
     },
     {
      "id": "20056ea1-d6ab-4fb5-a9ef-2bc0edabd407",
@@ -1497,7 +1464,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 31,
+   "total": 30,
    "jobs": [
     {
      "id": "6270839004",
@@ -1597,17 +1564,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
-     "id": "6216629004",
-     "title": "Senior VFX Artist - Socialpoint",
-     "location": "Barcelona, Spain",
-     "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6216629004",
-     "remote": false,
-     "posted": "2026-11-30T08:52:36-05:00",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-30T16:52:30+00:00"
     },
     {
      "id": "6237346004",
@@ -1747,198 +1703,9 @@
    "domain": "productmadness.com",
    "careers": "https://careers.aristocrat.com/en/",
    "logos": [],
-   "status": "ok",
-   "since": "2026-10-29T00:15:52+00:00",
-   "total": 40,
-   "jobs": [
-    {
-     "id": "R0023071",
-     "title": "AI Engineer",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/ML-Engineer_R0023071",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-03T18:47:27+00:00"
-    },
-    {
-     "id": "R0019205-1",
-     "title": "Animator",
-     "location": "Spain (Barcelona)",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/UI-Animator_R0019205-1",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-29T00:15:52+00:00"
-    },
-    {
-     "id": "R0023080-1",
-     "title": "Art Lead",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Art-Lead_R0023080-1",
-     "remote": false,
-     "posted": "2026-12-22",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-05T09:04:25+00:00"
-    },
-    {
-     "id": "R0023293-1",
-     "title": "Associate Technical Product Owner",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Associate-Technical-Product-Owner_R0023293-1",
-     "remote": false,
-     "posted": "2026-12-08",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-13T18:46:57+00:00"
-    },
-    {
-     "id": "R0023128-1",
-     "title": "Data Scientist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Data-Scientist_R0023128-1",
-     "remote": false,
-     "posted": "2026-12-04",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-06T12:55:34+00:00"
-    },
-    {
-     "id": "R0023496",
-     "title": "GameOps Intern (3-Month Internship)",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/GameOps-Intern--3-Month-Internship-_R0023496",
-     "remote": false,
-     "posted": "2026-12-04",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-04T14:43:12+00:00"
-    },
-    {
-     "id": "R0022972",
-     "title": "Growth Data Scientist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Growth-Data-Scientist_R0022972",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-06T12:55:34+00:00"
-    },
-    {
-     "id": "R0023150-1",
-     "title": "Junior Game Economy Manager",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Junior-Game-Economy-Manager_R0023150-1",
-     "remote": false,
-     "posted": "2026-11-25",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-24T15:51:12+00:00"
-    },
-    {
-     "id": "R0023038",
-     "title": "Junior Product Analyst",
-     "location": "Spain (Barcelona)",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/Associate-Product-Analyst_R0023038",
-     "remote": false,
-     "posted": "2026-12-16",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-05T15:55:11+00:00"
-    },
-    {
-     "id": "R0022488",
-     "title": "MLOps Engineer",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/ML-Engineer_R0022488",
-     "remote": false,
-     "posted": "2026-12-02",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-10-29T00:15:52+00:00"
-    },
-    {
-     "id": "R0023079",
-     "title": "Principal Tech Artist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Principal-Tech-Artist_R0023079",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-10T22:22:18+00:00"
-    },
-    {
-     "id": "R0023103-1",
-     "title": "Product Manager",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Product-Manager_R0023103-1",
-     "remote": false,
-     "posted": "2026-12-08",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-13T18:46:57+00:00"
-    },
-    {
-     "id": "R0023481-1",
-     "title": "Product Principal Manager",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Product-Principal-Manager_R0023481-1",
-     "remote": false,
-     "posted": "2026-12-23",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-23T06:47:04+00:00"
-    },
-    {
-     "id": "R0023070",
-     "title": "Senior AI Engineer",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-ML-Engineer_R0023070",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-03T18:47:27+00:00"
-    },
-    {
-     "id": "R0023296-1",
-     "title": "Senior Game BI Specialist",
-     "location": "Spain (Barcelona)",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Spain-Barcelona/Senior-Game-BI-Specialist_R0023296-1",
-     "remote": false,
-     "posted": "2026-12-12",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-13T18:46:57+00:00"
-    },
-    {
-     "id": "R0023484-1",
-     "title": "Senior Product Manager",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Senior-Product-Manager-_R0023484-1",
-     "remote": false,
-     "posted": "2026-12-23",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-23T06:47:04+00:00"
-    },
-    {
-     "id": "R0022927",
-     "title": "Stochastic Modelling Specialist",
-     "location": "Barcelona, Spain",
-     "url": "https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Barcelona-Spain/Stochastic-Modelling-Specialist_R0022927",
-     "remote": false,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-11-17T18:46:29+00:00"
-    }
-   ]
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "jobs": null
   },
   {
    "id": "bandainamco",
@@ -2221,7 +1988,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 57,
+   "total": 56,
    "jobs": [
     {
      "id": "R028072",
@@ -2462,7 +2229,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 283,
+   "total": 284,
    "jobs": [
     {
      "id": "216607",
@@ -2507,17 +2274,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-11-02T23:53:02+00:00"
-    },
-    {
-     "id": "216259",
-     "title": "Associate Quality Designer - Frostbite (12 months contract)",
-     "location": "Bucharest, Romania",
-     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Associate-Quality-Designer/216259",
-     "remote": false,
-     "posted": null,
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
      "id": "216974",
@@ -2729,6 +2485,17 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
+     "id": "217065",
+     "title": "Narrative Designer",
+     "location": "Guildford, United Kingdom",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Narrative-Designer/217065",
+     "remote": false,
+     "posted": null,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-23T12:16:00+00:00"
+    },
+    {
      "id": "216586",
      "title": "Quality Designer",
      "location": "Shanghai, China",
@@ -2782,6 +2549,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-16T01:07:30+00:00"
+    },
+    {
+     "id": "217064",
+     "title": "Senior Systems Designer",
+     "location": "Guildford, United Kingdom",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Senior-Systems-Designer/217064",
+     "remote": false,
+     "posted": null,
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-23T12:16:00+00:00"
     },
     {
      "id": "217013",
@@ -2894,6 +2672,17 @@
      "firstSeen": "2026-12-15T18:46:50+00:00"
     },
     {
+     "id": "216689",
+     "title": "Videogame Tester - Arabic (Future Opportunity)",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Videogame-Tester-Arabic/216689",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-10T22:22:18+00:00"
+    },
+    {
      "id": "208365",
      "title": "Videogame Tester - Dutch",
      "location": "Madrid, Spain",
@@ -2916,6 +2705,28 @@
      "firstSeen": "2026-11-25T15:34:17+00:00"
     },
     {
+     "id": "212719",
+     "title": "Videogame Tester - Mexican Spanish",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Videogame-Tester-Mexican-Spanish/212719",
+     "remote": false,
+     "posted": "2026-02-12T00:00:00+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-23T12:16:00+00:00"
+    },
+    {
+     "id": "216688",
+     "title": "Videogame Tester - Mexican Spanish (Future Opportunity)",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Videogame-Tester-Mexican-Spanish/216688",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-11-10T22:22:18+00:00"
+    },
+    {
      "id": "213711",
      "title": "Videogame Tester - Simplified Chinese",
      "location": "Madrid, Spain",
@@ -2925,6 +2736,17 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-12-16T15:56:50+00:00"
+    },
+    {
+     "id": "212722",
+     "title": "Videogame Tester - Turkish",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Videogame-Tester-Turkish/212722",
+     "remote": false,
+     "posted": "2026-02-12T00:00:00+00:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-23T12:16:00+00:00"
     }
    ]
   },
@@ -3424,7 +3246,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 385,
+   "total": 374,
    "jobs": [
     {
      "id": "31365",
@@ -3479,17 +3301,6 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xE7-senior-designer/",
      "remote": false,
      "posted": "2026-12-19T10:31:28+00:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "37715",
-     "title": "Senior Game Designer | Concepteur(-trice) de jeux senior",
-     "location": "Vancouver, British Columbia, Canada",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xoX-senior-game-designer-concepteur-trice-de-jeux-senior/",
-     "remote": false,
-     "posted": "2026-09-18T10:32:07+01:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -3642,18 +3453,6 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "38563",
-     "title": "Freelance Translators Onsite Temp project 2027- EN into ES/FR/DE/IT/NL/PL/RU",
-     "location": "Barcelona, Catalonia, Spain",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/je4-freelance-translators-onsite-temp-project-2027-en-into-esfrdeitnlplru/",
-     "remote": false,
-     "posted": "2026-12-19T10:31:55+00:00",
-     "freelance": true,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-05T14:19:02+00:00"
     },
     {
      "id": "38343",
@@ -4299,9 +4098,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 6,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
@@ -4545,17 +4345,6 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-10-29T14:16:28+00:00"
-    },
-    {
-     "id": "php-developer-igaming-remote-canada-or-europe-75k-85k-cad-north-america-europe-53188-29526",
-     "title": "PHP Developer | iGaming | Remote Canada or Europe | $75k-$85k CAD",
-     "location": "Remote, North America, Europe",
-     "url": "https://www.pentasia.com/careers/php-developer-igaming-remote-canada-or-europe-75k-85k-cad-north-america-europe-53188-29526",
-     "remote": true,
-     "posted": null,
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-10T18:45:40+00:00"
     },
     {
      "id": "principal-streaming-technology-quality-lead-remote-47439-29439",
