@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:47:14+00:00",
+ "updated": "2026-12-23T01:26:45+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -14,7 +14,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 158,
+   "total": 157,
    "jobs": [
     {
      "id": "5388806008",
@@ -61,23 +61,23 @@
      "firstSeen": "2026-12-07T16:56:39+00:00"
     },
     {
-     "id": "5379017008",
-     "title": "Lead Systems Designer - Star Trek Fleet Command",
-     "location": "GB - London, United Kingdom",
-     "url": "https://job-boards.greenhouse.io/scopely/jobs/5379017008?gh_jid=5379017008",
-     "remote": false,
-     "posted": "2026-08-13T06:52:46-04:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
-    {
      "id": "5388807008",
      "title": "Lead Systems Designer - Star Trek Fleet Command",
      "location": "IE - Dublin, Ireland",
      "url": "https://job-boards.greenhouse.io/scopely/jobs/5388807008?gh_jid=5388807008",
      "remote": false,
      "posted": "2026-08-13T06:54:47-04:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T17:44:43+00:00"
+    },
+    {
+     "id": "5379017008",
+     "title": "Lead Systems Designer - Star Trek Fleet Command",
+     "location": "GB - London, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5379017008?gh_jid=5379017008",
+     "remote": false,
+     "posted": "2026-08-13T06:52:46-04:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T17:44:43+00:00"
@@ -2021,7 +2021,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 54,
+   "total": 57,
    "jobs": [
     {
      "id": "R028072",
@@ -2044,6 +2044,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "R028499",
+     "title": "Expert Combat Designer - Methodical Games",
+     "location": "Raleigh, North Carolina, United States of America",
+     "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Raleigh/Expert-Combat-Designer---Methodical-Games_R028499",
+     "remote": false,
+     "posted": "2026-12-22T00:00:00.000+0000",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-23T01:26:45+00:00"
     },
     {
      "id": "R025769",
@@ -2088,6 +2099,17 @@
      "design": true,
      "local": false,
      "firstSeen": "2026-12-03T18:46:36+00:00"
+    },
+    {
+     "id": "R028500",
+     "title": "Lead Level Designer - Methodical Games",
+     "location": "Raleigh, North Carolina, United States of America",
+     "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Raleigh/Lead-Level-Designer---Methodical-Games_R028500",
+     "remote": false,
+     "posted": "2026-12-22T00:00:00.000+0000",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-12-23T01:26:45+00:00"
     },
     {
      "id": "R026708",
@@ -2240,7 +2262,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 287,
+   "total": 284,
    "jobs": [
     {
      "id": "216607",
@@ -3892,7 +3914,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 170,
+   "total": 169,
    "jobs": [
     {
      "id": "6098184004",
@@ -4444,7 +4466,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
      "remote": true,
-     "posted": "2026-12-08",
+     "posted": "2026-12-09",
      "employer": "Dewais",
      "level": "Senior",
      "employment": "Part time",
@@ -4458,7 +4480,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-12-01",
+     "posted": "2026-12-02",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4472,7 +4494,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-15",
+     "posted": "2026-12-16",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -4486,7 +4508,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-designer-20",
      "remote": true,
-     "posted": "2026-12-17",
+     "posted": "2026-12-18",
      "employer": "Farom Studio",
      "level": "Junior",
      "employment": "Full time",
@@ -4500,7 +4522,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/lead-game-designer-133",
      "remote": true,
-     "posted": "2026-12-15",
+     "posted": "2026-12-16",
      "employer": "Junkineering",
      "employment": "Full time",
      "design": true,
@@ -4513,7 +4535,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-15",
+     "posted": "2026-12-16",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
@@ -4527,7 +4549,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-artist-project-based-contract",
      "remote": true,
-     "posted": "2026-12-17",
+     "posted": "2026-12-18",
      "employer": "SayGames",
      "employment": "Part time",
      "design": false,
