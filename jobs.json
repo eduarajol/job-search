@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:24:23+00:00",
+ "updated": "2026-12-24T18:47:06+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -2196,7 +2196,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 283,
+   "total": 284,
    "jobs": [
     {
      "id": "216607",
@@ -3500,9 +3500,10 @@
    "domain": "jamcity.com",
    "careers": "https://www.jamcity.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 502: Bad Gateway",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 8,
+   "jobs": []
   },
   {
    "id": "scorewarrior",
@@ -3846,7 +3847,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 169,
+   "total": 170,
    "jobs": [
     {
      "id": "6098184004",
@@ -3939,7 +3940,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 60,
+   "total": 59,
    "jobs": [
     {
      "id": "4426184009",
@@ -4031,9 +4032,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 6,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
@@ -4089,7 +4091,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 87,
+   "total": 86,
    "jobs": [
     {
      "id": "account-manager-italian-speaking-europe-53015-29516",
@@ -4378,7 +4380,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-11-17T19:32:37+00:00",
-   "total": 6,
+   "total": 5,
    "jobs": [
     {
      "id": "game-designer-537",
@@ -4414,7 +4416,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-designer-20",
      "remote": true,
-     "posted": "2026-12-18",
+     "posted": "2026-12-17",
      "employer": "Farom Studio",
      "level": "Junior",
      "employment": "Full time",
@@ -4448,19 +4450,6 @@
      "design": true,
      "local": true,
      "firstSeen": "2026-12-09T18:45:51+00:00"
-    },
-    {
-     "id": "game-uiux-artist-project-based-contract",
-     "title": "Game UI/UX Artist (Project-Based / Contract)",
-     "location": "Remote",
-     "url": "https://ingamejob.com/en/job/game-uiux-artist-project-based-contract",
-     "remote": true,
-     "posted": "2026-12-18",
-     "employer": "SayGames",
-     "employment": "Part time",
-     "design": false,
-     "local": true,
-     "firstSeen": "2026-12-17T12:54:24+00:00"
     }
    ]
   }
