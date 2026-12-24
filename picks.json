@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:50:30Z",
-  "basedOn": "2026-12-24T06:47:03+00:00",
+  "updated": "2026-12-24T18:49:35Z",
+  "basedOn": "2026-12-24T18:47:06+00:00",
   "picks": [
     {
       "key": "ubisoft:744000167686504",
@@ -48,9 +48,9 @@
       "reason": "UX/UI en remoto para juegos de PC: flujos, prototipos y gráficos de interfaz. Pide 2+ años en juegos. Oferta en ruso, con contenido adulto."
     },
     {
-      "key": "ingamejob:game-design-consultant-camera-controlled-fitness-games",
+      "key": "viragames:69b850bf-c636-415d-a1f6-354f9b7b710f",
       "fit": "Baja",
-      "reason": "Consultoría remota a tiempo parcial: FTUE, progresión y specs para minijuegos fitness móviles. Pide 5+ años en móvil casual y ucraniano."
+      "reason": "Senior Game Designer remoto en móvil F2P: sistemas core y meta, progresión y GDD. Pide 5+ años en móvil y Unity básico. Oferta en ucraniano."
     }
   ]
 }
