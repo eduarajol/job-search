@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:47:06+00:00",
+ "updated": "2026-12-25T01:23:50+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -2196,7 +2196,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 284,
+   "total": 283,
    "jobs": [
     {
      "id": "216607",
@@ -4388,7 +4388,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-11-26",
+     "posted": "2026-11-27",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4402,7 +4402,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-10",
+     "posted": "2026-12-11",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -4416,7 +4416,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-designer-20",
      "remote": true,
-     "posted": "2026-12-17",
+     "posted": "2026-12-18",
      "employer": "Farom Studio",
      "level": "Junior",
      "employment": "Full time",
@@ -4430,7 +4430,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/lead-game-designer-133",
      "remote": true,
-     "posted": "2026-12-17",
+     "posted": "2026-12-18",
      "employer": "Junkineering",
      "employment": "Full time",
      "design": true,
@@ -4443,7 +4443,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-10",
+     "posted": "2026-12-11",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
