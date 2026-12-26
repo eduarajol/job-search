@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T06:50:09Z",
-  "basedOn": "2026-12-26T06:46:55+00:00",
+  "updated": "2026-12-26T18:50:20Z",
+  "basedOn": "2026-12-26T18:47:04+00:00",
   "picks": [
     {
       "key": "ubisoft:744000167686504",
@@ -13,14 +13,14 @@
       "reason": "Principal UX en Monopoly GO! (Barcelona): visión UX y mentoría en un F2P móvil masivo. Pide 8+ años de UX en juegos."
     },
     {
-      "key": "voodoo:d0da8c05-1d29-4fe4-a813-7ed3f0c47b0e",
-      "fit": "Baja",
-      "reason": "Level Designer de modos multijugador para Paper.io 2, remoto o Barcelona. Pide 5+ años en F2P móvil y ajustar modos en Unity."
-    },
-    {
       "key": "userwise:648F4A33B9",
       "fit": "Baja",
       "reason": "Game Designer y product builder en remoto para juegos móviles con IA: conceptos, KPIs y prototipos. Pide 6+ años en juegos móviles."
+    },
+    {
+      "key": "ubisoft-mobile:744000165080829",
+      "fit": "Baja",
+      "reason": "Diseño de economía F2P en Barcelona: monetización, tienda y calendario de LiveOps. Pide experiencia previa en economías de juegos."
     },
     {
       "key": "outfit7:7823877003",
@@ -28,14 +28,14 @@
       "reason": "Senior Game Designer de juegos casual de Talking Tom, Barcelona o Ljubljana. Pide 5+ años, títulos móviles lanzados y Unity."
     },
     {
+      "key": "voodoo:d0da8c05-1d29-4fe4-a813-7ed3f0c47b0e",
+      "fit": "Baja",
+      "reason": "Level Designer de modos multijugador para Paper.io 2, remoto o Barcelona. Pide 5+ años en F2P móvil y ajustar modos en Unity."
+    },
+    {
       "key": "scopely:5388806008",
       "fit": "Baja",
       "reason": "Lead de sistemas en Star Trek Fleet Command (4X MMO móvil), Barcelona. Dirige el pipeline de features. Pide 8+ años en F2P."
-    },
-    {
-      "key": "ingamejob:game-designer-537",
-      "fit": "Baja",
-      "reason": "Game Designer remoto en puzzles móviles: mecánicas, UX y balance de niveles. Pide 5+ años en la industria y LiveOps."
     },
     {
       "key": "ingamejob:game-designer-ai-native",
