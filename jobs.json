@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:46:55+00:00",
+ "updated": "2026-12-26T12:53:53+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -3180,7 +3180,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 358,
+   "total": 357,
    "jobs": [
     {
      "id": "31365",
@@ -4032,9 +4032,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 6,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
@@ -4379,22 +4380,8 @@
    "logos": [],
    "status": "ok",
    "since": "2026-11-17T19:32:37+00:00",
-   "total": 5,
+   "total": 4,
    "jobs": [
-    {
-     "id": "game-designer-537",
-     "title": "Game Designer",
-     "location": "Remote",
-     "url": "https://ingamejob.com/en/job/game-designer-537",
-     "remote": true,
-     "posted": "2026-11-26",
-     "employer": "Hitapps",
-     "level": "Senior",
-     "employment": "Full time",
-     "design": true,
-     "local": true,
-     "firstSeen": "2026-11-17T19:32:37+00:00"
-    },
     {
      "id": "game-designer-ai-native",
      "title": "Game Designer (AI-native)",
