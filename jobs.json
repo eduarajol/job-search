@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:47:10+00:00",
+ "updated": "2026-12-29T01:05:39+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1557,7 +1557,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 3,
+   "total": 5,
    "jobs": []
   },
   {
@@ -2196,7 +2196,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 283,
+   "total": 282,
    "jobs": [
     {
      "id": "216607",
@@ -3847,7 +3847,7 @@
    "logos": [],
    "status": "ok",
    "since": "2026-10-29T14:16:28+00:00",
-   "total": 170,
+   "total": 169,
    "jobs": [
     {
      "id": "6098184004",
@@ -4388,7 +4388,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-12-28",
+     "posted": "2026-12-29",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4402,7 +4402,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-14",
+     "posted": "2026-12-15",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
@@ -4416,7 +4416,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-uiux-designer-20",
      "remote": true,
-     "posted": "2026-12-21",
+     "posted": "2026-12-22",
      "employer": "Farom Studio",
      "level": "Junior",
      "employment": "Full time",
@@ -4430,7 +4430,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/lead-game-designer-133",
      "remote": true,
-     "posted": "2026-12-14",
+     "posted": "2026-12-15",
      "employer": "Junkineering",
      "employment": "Full time",
      "design": true,
@@ -4443,7 +4443,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-14",
+     "posted": "2026-12-15",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
