@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:29:23+00:00",
+ "updated": "2026-12-29T18:47:01+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -1315,7 +1315,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 98,
+   "total": 100,
    "jobs": [
     {
      "id": "d0da8c05-1d29-4fe4-a813-7ed3f0c47b0e",
@@ -1364,7 +1364,7 @@
     },
     {
      "id": "b5bfc390-c999-4569-929d-51ed257ee259",
-     "title": "Game Artist - Paper.io 2",
+     "title": "Generalist Game Artist - Paper.io 2",
      "location": "Barcelona; Paris; Amsterdam; Remote",
      "url": "https://jobs.ashbyhq.com/voodoo/b5bfc390-c999-4569-929d-51ed257ee259",
      "remote": true,
@@ -1572,7 +1572,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 1,
+   "total": 0,
    "jobs": []
   },
   {
@@ -4043,9 +4043,10 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
-   "jobs": null
+   "status": "ok",
+   "since": "2026-10-29T14:16:28+00:00",
+   "total": 6,
+   "jobs": []
   },
   {
    "id": "marvelstudios",
