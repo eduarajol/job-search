@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:47:13+00:00",
+ "updated": "2026-12-29T13:29:23+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -2196,7 +2196,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 282,
+   "total": 283,
    "jobs": [
     {
      "id": "216607",
@@ -2615,6 +2615,17 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-12-22T18:47:14+00:00"
+    },
+    {
+     "id": "216409",
+     "title": "Legal Counsel",
+     "location": "Madrid, Spain",
+     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Legal-Counsel/216409",
+     "remote": false,
+     "posted": null,
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
      "id": "216913",
@@ -3180,7 +3191,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 368,
+   "total": 364,
    "jobs": [
     {
      "id": "31365",
@@ -3356,17 +3367,6 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
-     "id": "36186",
-     "title": "Technical Designer (Remote) - Talent Pipeline",
-     "location": "Czechia",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgJ-technical-designer-remote-talent-pipeline/",
-     "remote": true,
-     "posted": "2026-06-06T10:32:06+01:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
      "id": "36187",
      "title": "Technical Designer (Remote) - Talent Pipeline",
      "location": "Netherlands",
@@ -3384,6 +3384,17 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgc-technical-designer-remote-talent-pipeline/",
      "remote": true,
      "posted": "2026-06-06T10:32:11+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
+     "id": "36186",
+     "title": "Technical Designer (Remote) - Talent Pipeline",
+     "location": "Czechia",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgJ-technical-designer-remote-talent-pipeline/",
+     "remote": true,
+     "posted": "2026-06-06T10:32:06+01:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
@@ -4387,7 +4398,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-12-29",
+     "posted": "2026-12-28",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
