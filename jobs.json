@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:47:06+00:00",
+ "updated": "2026-12-30T12:48:02+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -2196,7 +2196,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 283,
+   "total": 278,
    "jobs": [
     {
      "id": "216607",
@@ -3191,7 +3191,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 369,
+   "total": 368,
    "jobs": [
     {
      "id": "31365",
@@ -4399,7 +4399,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-537",
      "remote": true,
-     "posted": "2026-12-29",
+     "posted": "2026-12-28",
      "employer": "Hitapps",
      "level": "Senior",
      "employment": "Full time",
@@ -4413,7 +4413,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/game-designer-ai-native",
      "remote": true,
-     "posted": "2026-12-16",
+     "posted": "2026-12-09",
      "employer": "AB Games",
      "level": "Middle",
      "employment": "Full time",
