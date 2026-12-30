@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:48:02+00:00",
+ "updated": "2026-12-30T18:46:57+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -856,19 +856,8 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 7,
+   "total": 6,
    "jobs": [
-    {
-     "id": "744000158059429",
-     "title": "Game Designer (Mobile)",
-     "location": "Barcelona, CT, Spain",
-     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158059429",
-     "remote": false,
-     "posted": "2026-10-27T14:12:04.221Z",
-     "design": true,
-     "local": true,
-     "firstSeen": "2026-10-28T17:44:43+00:00"
-    },
     {
      "id": "744000165080829",
      "title": "Game Economy Designer",
@@ -1955,7 +1944,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 57,
+   "total": 56,
    "jobs": [
     {
      "id": "R028072",
@@ -2910,7 +2899,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T17:44:43+00:00",
-   "total": 12,
+   "total": 11,
    "jobs": [
     {
      "id": "8312615",
@@ -3552,7 +3541,7 @@
    "logos": null,
    "status": "ok",
    "since": "2026-11-05T09:54:19+00:00",
-   "total": 7,
+   "total": 8,
    "jobs": [
     {
      "id": "5d126fe5-4704-4330-b399-f9335871097e",
@@ -3586,6 +3575,17 @@
      "design": false,
      "local": true,
      "firstSeen": "2026-11-18T18:46:23+00:00"
+    },
+    {
+     "id": "d7151434-2d64-4066-b6bf-ea94455df6d0",
+     "title": "3D Environment Artist (Middle/Middle+)",
+     "location": "Europe (Remote), Kyiv, Ukraine",
+     "url": "https://viragames.teamtailor.com/jobs/8955407-3d-environment-artist-middle-middle",
+     "remote": true,
+     "posted": "2026-12-30T14:57:54+01:00",
+     "design": false,
+     "local": true,
+     "firstSeen": "2026-12-30T18:46:57+00:00"
     },
     {
      "id": "fc363c17-f505-4d6c-9bcb-727f93fb5707",
@@ -4043,10 +4043,9 @@
    "domain": "pixar.com",
    "careers": "https://www.pixar.com/careers",
    "logos": [],
-   "status": "ok",
-   "since": "2026-10-29T14:16:28+00:00",
-   "total": 6,
-   "jobs": []
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "jobs": null
   },
   {
    "id": "marvelstudios",
@@ -4454,7 +4453,7 @@
      "location": "Remote",
      "url": "https://ingamejob.com/en/job/uxui-designer-40",
      "remote": true,
-     "posted": "2026-12-16",
+     "posted": "2026-12-09",
      "employer": "Octo Games Studio",
      "level": "Middle",
      "employment": "Full time",
