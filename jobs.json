@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:53:35+00:00",
+ "updated": "2026-12-30T06:47:06+00:00",
  "companies": [
   {
    "id": "scopely",
@@ -3191,7 +3191,7 @@
    ],
    "status": "ok",
    "since": "2026-10-28T22:59:48+00:00",
-   "total": 364,
+   "total": 369,
    "jobs": [
     {
      "id": "31365",
@@ -3367,6 +3367,17 @@
      "firstSeen": "2026-10-28T22:59:48+00:00"
     },
     {
+     "id": "36186",
+     "title": "Technical Designer (Remote) - Talent Pipeline",
+     "location": "Czechia",
+     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgJ-technical-designer-remote-talent-pipeline/",
+     "remote": true,
+     "posted": "2026-06-06T10:32:06+01:00",
+     "design": true,
+     "local": false,
+     "firstSeen": "2026-10-28T22:59:48+00:00"
+    },
+    {
      "id": "36187",
      "title": "Technical Designer (Remote) - Talent Pipeline",
      "location": "Netherlands",
@@ -3384,17 +3395,6 @@
      "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgc-technical-designer-remote-talent-pipeline/",
      "remote": true,
      "posted": "2026-06-06T10:32:11+01:00",
-     "design": true,
-     "local": false,
-     "firstSeen": "2026-10-28T22:59:48+00:00"
-    },
-    {
-     "id": "36186",
-     "title": "Technical Designer (Remote) - Talent Pipeline",
-     "location": "Czechia",
-     "url": "https://www.keywordsstudios.com/en/careers/browse-careers/xgJ-technical-designer-remote-talent-pipeline/",
-     "remote": true,
-     "posted": "2026-06-06T10:32:06+01:00",
      "design": true,
      "local": false,
      "firstSeen": "2026-10-28T22:59:48+00:00"
